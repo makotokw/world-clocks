@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.2] – 2026/MM/DD (Chrome Extension)
+## [1.2] – 2026/08/15 (Chrome Extension)
 
 - Chrome: Added an option to select the digital clock font (Days One, System Default, Inter, Rajdhani, Oxanium, Chakra Petch, Orbitron, DSEG7 Modern)
 - Chrome: Replaced the bundled digital clock font (`Days.otf`) with the OFL-licensed Days One
