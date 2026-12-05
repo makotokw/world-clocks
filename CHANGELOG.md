@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.3] – 2026/12/05 (Chrome Extension)
+
+- Chrome: Added Undo below the clock list to restore the most recently deleted clock, available until the next deletion or the popup is closed
+
 ## [1.2] – 2026/08/15 (Chrome Extension)
 
 - Chrome: Added an option to select the digital clock font (Days One, System Default, Inter, Rajdhani, Oxanium, Chakra Petch, Orbitron, DSEG7 Modern)
