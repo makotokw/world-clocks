@@ -1,5 +1,9 @@
 # Changelog
 
+## [Next Version] (Chrome Extension)
+
+- Chrome: Fixed the Undo toast remaining visible and usable after finishing editing; finishing editing now clears the pending undo
+
 ## [1.3] – 2026/12/05 (Chrome Extension)
 
 - Chrome: Added Undo below the clock list to restore the most recently deleted clock, available until the next deletion or the popup is closed

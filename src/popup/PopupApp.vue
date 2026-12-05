@@ -104,6 +104,7 @@ watch(
 
 const toggleEditMode = () => {
   isEditMode.value = !isEditMode.value;
+  if (!isEditMode.value) pendingUndo.value = null;
 };
 
 const addClock = () => {
@@ -120,7 +121,7 @@ const removeClock = (index: number) => {
 };
 
 const undoRemove = () => {
-  if (!pendingUndo.value) return;
+  if (!isEditMode.value || !pendingUndo.value) return;
 
   const { locale, deletedIndex } = pendingUndo.value;
   const insertAt = Math.min(deletedIndex, locales.value.length);
@@ -167,7 +168,7 @@ const availableSkins = Object.keys(CoolClock.config.skins);
     </div>
 
     <transition name="toast-fade">
-      <div v-if="pendingUndo" class="undo-toast" role="status" aria-live="polite">
+      <div v-if="isEditMode && pendingUndo" class="undo-toast" role="status" aria-live="polite">
         <span class="undo-toast-message">
           {{ t('CLOCK_REMOVED_MESSAGE', [pendingUndo.locale.label]) }}
         </span>
