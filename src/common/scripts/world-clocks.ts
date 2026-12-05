@@ -36,7 +36,12 @@ class WorldClocks {
       if (typeof window !== 'undefined' && window.localStorage) {
         const storedValue = window.localStorage.getItem(key);
         if (storedValue !== null) {
-          value = storedValue as unknown as T;
+          if (typeof defaultValue === 'number') {
+            const parsed = Number(storedValue);
+            value = (Number.isNaN(parsed) ? defaultValue : parsed) as unknown as T;
+          } else {
+            value = storedValue as unknown as T;
+          }
         }
       }
     } catch (e) {
