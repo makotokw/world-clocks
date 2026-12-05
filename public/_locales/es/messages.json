@@ -35,6 +35,8 @@
   "DIGITAL_CLOCK_24H": { "message": "Usar formato de 24 horas" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Mostrar segundos" },
   "SHOW_DATE_LABEL": { "message": "Mostrar fecha" },
+  "CLOCK_REMOVED_MESSAGE": { "message": "$1 eliminado" },
+  "UNDO_LABEL": { "message": "Deshacer" },
   "SHOW_FOOTER_LABEL": { "message": "Mostrar pie de página" },
   "SHOW_FOOTER_HELP": {
     "message": "Marca esta opción si quieres cambiar los relojes en la ventana emergente"

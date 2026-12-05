@@ -13,8 +13,13 @@ import {
 } from '@/common/scripts/digital-clock-fonts';
 import TheCopyright from '@/common/components/TheCopyright.vue';
 
-function t(key: string): string {
-  return WorldClocks.msg(key);
+function t(key: string, args?: string | (string | number)[]): string {
+  return WorldClocks.msg(key, args);
+}
+
+interface PendingUndoClock {
+  locale: IanaLocale;
+  deletedIndex: number;
 }
 
 const radius = ref(WorldClocks.pref.get('radius', 40));
@@ -39,6 +44,7 @@ const showFooter = ref(WorldClocks.pref.get('showFooter', 'true') !== 'false');
 const column = ref(WorldClocks.pref.get('column', 4));
 const isEditMode = ref(false);
 const locales = ref<IanaLocale[]>(WorldClocks.loadLocales());
+const pendingUndo = ref<PendingUndoClock | null>(null);
 
 onMounted(() => {
   document.documentElement.lang = chrome.i18n.getUILanguage();
@@ -105,7 +111,21 @@ const addClock = () => {
 };
 
 const removeClock = (index: number) => {
-  locales.value.splice(index, 1);
+  if (index < 0 || index >= locales.value.length) return;
+
+  const [removed] = locales.value.splice(index, 1);
+  if (!removed) return;
+
+  pendingUndo.value = { locale: removed, deletedIndex: index };
+};
+
+const undoRemove = () => {
+  if (!pendingUndo.value) return;
+
+  const { locale, deletedIndex } = pendingUndo.value;
+  const insertAt = Math.min(deletedIndex, locales.value.length);
+  locales.value.splice(insertAt, 0, locale);
+  pendingUndo.value = null;
 };
 
 const availableSkins = Object.keys(CoolClock.config.skins);
@@ -145,6 +165,17 @@ const availableSkins = Object.keys(CoolClock.config.skins);
         </template>
       </draggable>
     </div>
+
+    <transition name="toast-fade">
+      <div v-if="pendingUndo" class="undo-toast" role="status" aria-live="polite">
+        <span class="undo-toast-message">
+          {{ t('CLOCK_REMOVED_MESSAGE', [pendingUndo.locale.label]) }}
+        </span>
+        <button type="button" class="undo-toast-button" @click="undoRemove">
+          {{ t('UNDO_LABEL') }}
+        </button>
+      </div>
+    </transition>
 
     <div v-if="showFooter" class="footer">
       <div class="option-header well">
@@ -306,6 +337,59 @@ legend {
 .option-header {
   margin-bottom: $spacing-tiny;
   text-align: center;
+}
+
+.undo-toast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-small;
+  margin: 0 $spacing-tiny $spacing-tiny;
+  padding: $spacing-small;
+  color: $color-text;
+  background: $color-bg-white;
+  border: 1px solid $color-border-light;
+  @include border-radius(4px);
+  @include box-shadow(0 1px 4px rgba(0, 0, 0, 0.15));
+}
+
+.undo-toast-message {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.undo-toast-button {
+  flex: 0 0 auto;
+  border: 0;
+  padding: 0;
+  color: $color-primary;
+  background: transparent;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+
+  &:focus {
+    outline: 1px solid $color-focus-blue;
+    outline-offset: 2px;
+  }
+}
+
+.toast-fade-enter-active,
+.toast-fade-leave-active {
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.toast-fade-enter-from,
+.toast-fade-leave-to {
+  opacity: 0;
+  transform: translateY(4px);
 }
 
 /* Vue transition for blind effect */

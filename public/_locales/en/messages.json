@@ -35,6 +35,8 @@
   "DIGITAL_CLOCK_24H": { "message": "Use 24h" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Show Seconds" },
   "SHOW_DATE_LABEL": { "message": "Show Date" },
+  "CLOCK_REMOVED_MESSAGE": { "message": "$1 removed" },
+  "UNDO_LABEL": { "message": "Undo" },
   "SHOW_FOOTER_LABEL": { "message": "Show Footer" },
   "SHOW_FOOTER_HELP": {
     "message": "Please check if you need to change clocks on the popup page"

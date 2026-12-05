@@ -35,6 +35,8 @@
   "DIGITAL_CLOCK_24H": { "message": "24-Stunden-Format verwenden" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Sekunden anzeigen" },
   "SHOW_DATE_LABEL": { "message": "Datum anzeigen" },
+  "CLOCK_REMOVED_MESSAGE": { "message": "$1 wurde gelöscht" },
+  "UNDO_LABEL": { "message": "Rückgängig" },
   "SHOW_FOOTER_LABEL": { "message": "Fußzeile anzeigen" },
   "SHOW_FOOTER_HELP": {
     "message": "Aktivieren Sie diese Option, wenn Sie die Uhren auf der Pop-up-Seite ändern möchten"

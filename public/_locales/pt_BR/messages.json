@@ -35,6 +35,8 @@
   "DIGITAL_CLOCK_24H": { "message": "Usar formato de 24 horas" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Mostrar segundos" },
   "SHOW_DATE_LABEL": { "message": "Mostrar data" },
+  "CLOCK_REMOVED_MESSAGE": { "message": "$1 removido" },
+  "UNDO_LABEL": { "message": "Desfazer" },
   "SHOW_FOOTER_LABEL": { "message": "Mostrar rodapé" },
   "SHOW_FOOTER_HELP": {
     "message": "Marque esta opção se quiser alterar os relógios na página do popup"
