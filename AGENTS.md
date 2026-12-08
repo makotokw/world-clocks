@@ -13,7 +13,7 @@ with Vue 3 and TypeScript, bundled via Vite with the `@crxjs/vite-plugin`.
 - Vite 8 + `@crxjs/vite-plugin` for the extension build
 - SCSS for styling
 - Yarn 4 (`packageManager: yarn@4.12.0`) as the package manager
-- Node `^20.19.0 || >=22.12.0` is required by the toolchain;
+- Node `>=22.12.0` is required by the toolchain;
   `.node-version` pins the current Active LTS line, `24.15.0`
 
 ## Commands
