@@ -7,6 +7,8 @@ export interface TimeZoneEntry {
   comment?: string;
   aliases: string[];
   offsetMinutes?: number[];
+  latitude?: number;
+  longitude?: number;
 }
 
 interface TimeZoneData {
@@ -77,6 +79,10 @@ export function supportedTimeZones(entries: TimeZoneEntry[] = timeZones): TimeZo
 
 export function timeZoneCityName(zoneId: string): string {
   return (zoneId.split('/').pop() || zoneId).replace(/_/g, ' ');
+}
+
+export function findTimeZoneEntry(zoneId: string): TimeZoneEntry | undefined {
+  return timeZones.find((entry) => entry.id === zoneId);
 }
 
 export function formatTimeZoneLabel(entry: TimeZoneEntry): string {
