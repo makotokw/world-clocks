@@ -40,6 +40,7 @@ const showDigitalClockSeconds = ref(
   WorldClocks.pref.get('showDigitalClockSeconds', 'false') === 'true',
 );
 const showDate = ref(WorldClocks.pref.get('showDate', 'true') !== 'false');
+const showDayNight = ref(WorldClocks.pref.get('showDayNight', 'true') !== 'false');
 const showFooter = ref(WorldClocks.pref.get('showFooter', 'true') !== 'false');
 const column = ref(WorldClocks.pref.get('column', 4));
 const isEditMode = ref(false);
@@ -62,6 +63,7 @@ watch(showDigitalClock, (val) => WorldClocks.pref.set('showDigitalClock', val));
 watch(useDigitalClock24h, (val) => WorldClocks.pref.set('useDigitalClock24h', val));
 watch(showDigitalClockSeconds, (val) => WorldClocks.pref.set('showDigitalClockSeconds', val));
 watch(showDate, (val) => WorldClocks.pref.set('showDate', val));
+watch(showDayNight, (val) => WorldClocks.pref.set('showDayNight', val));
 watch(column, (val) => WorldClocks.pref.set('column', val));
 
 const listWidth = computed(() => {
@@ -155,6 +157,7 @@ const availableSkins = Object.keys(CoolClock.config.skins);
             :use-digital-clock24h="useDigitalClock24h"
             :show-digital-clock-seconds="showDigitalClockSeconds"
             :show-date="showDate"
+            :show-day-night="showDayNight"
             :digital-clock-font-size="digitalClockFontSize"
             :digital-clock-font="digitalClockFont"
             :digital-clock-font-bold="digitalClockFontBold"
@@ -228,6 +231,10 @@ const availableSkins = Object.keys(CoolClock.config.skins);
                 <label class="checkbox-label">
                   <input v-model="showSecondHand" type="checkbox" />
                   {{ t('SHOW_SECOND_HAND_LABEL') }}
+                </label>
+                <label class="checkbox-label">
+                  <input v-model="showDayNight" type="checkbox" />
+                  {{ t('SHOW_DAY_NIGHT_LABEL') }}
                 </label>
               </div>
             </div>
