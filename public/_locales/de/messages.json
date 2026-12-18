@@ -31,6 +31,7 @@
   "DETAIL_LABEL": { "message": "Detail" },
   "SHOW_SECOND_HAND_LABEL": { "message": "Sekundenzeiger anzeigen" },
   "SHOW_ANALOG_CLOCK_LABEL": { "message": "Analoguhr anzeigen" },
+  "SHOW_DAY_NIGHT_LABEL": { "message": "Tag/Nacht anzeigen" },
   "SHOW_DIGITAL_CLOCK_LABEL": { "message": "Digitaluhr anzeigen" },
   "DIGITAL_CLOCK_24H": { "message": "24-Stunden-Format verwenden" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Sekunden anzeigen" },
