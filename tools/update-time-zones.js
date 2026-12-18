@@ -32,6 +32,34 @@ function asStringArray(value, fieldName) {
   return value;
 }
 
+function parseDmsComponent(text, degreeDigits) {
+  const sign = text[0] === '-' ? -1 : 1;
+  const degrees = Number(text.slice(1, 1 + degreeDigits));
+  const minutes =
+    text.length > 1 + degreeDigits ? Number(text.slice(1 + degreeDigits, 3 + degreeDigits)) : 0;
+  const seconds =
+    text.length > 3 + degreeDigits ? Number(text.slice(3 + degreeDigits, 5 + degreeDigits)) : 0;
+  return sign * (degrees + minutes / 60 + seconds / 3600);
+}
+
+function parseIsoCoordinate(value) {
+  // zone1970.tab のフォーマットは ±DDMM±DDDMM（11文字）または
+  // ±DDMMSS±DDDMMSS（15文字）の固定幅のみ
+  if (value.length === 11) {
+    return {
+      latitude: parseDmsComponent(value.slice(0, 5), 2),
+      longitude: parseDmsComponent(value.slice(5, 11), 3),
+    };
+  }
+  if (value.length === 15) {
+    return {
+      latitude: parseDmsComponent(value.slice(0, 7), 2),
+      longitude: parseDmsComponent(value.slice(7, 15), 3),
+    };
+  }
+  return null;
+}
+
 function parseZoneTab(value) {
   const locationsByZoneId = new Map();
 
@@ -40,7 +68,7 @@ function parseZoneTab(value) {
       continue;
     }
 
-    const [countryCodes, , zoneId, comment] = line.split('\t');
+    const [countryCodes, coordinates, zoneId, comment] = line.split('\t');
     if (!countryCodes || !zoneId) {
       continue;
     }
@@ -50,11 +78,15 @@ function parseZoneTab(value) {
       name: regionNames.of(countryCode) || countryCode,
     }));
 
+    const coordinate = coordinates ? parseIsoCoordinate(coordinates) : null;
+
     locationsByZoneId.set(zoneId, {
       countries,
       country: countries.map((country) => country.name).join(', '),
       countryCode: countries.map((country) => country.code).join(','),
       comment: comment || undefined,
+      latitude: coordinate ? coordinate.latitude : undefined,
+      longitude: coordinate ? coordinate.longitude : undefined,
     });
   }
 
@@ -102,7 +134,7 @@ function offsetMinutes(zoneId) {
   );
 }
 
-function normalizeZone(zone) {
+function normalizeZone(zone, locationsByZoneId) {
   if (!zone || typeof zone !== 'object') {
     throw new TypeError('Expected zone to be an object');
   }
@@ -120,6 +152,12 @@ function normalizeZone(zone) {
     entry.comment = location.comment;
   }
 
+  const coordinateLocation = locationsByZoneId.get(zone.id);
+  if (coordinateLocation && coordinateLocation.latitude !== undefined) {
+    entry.latitude = coordinateLocation.latitude;
+    entry.longitude = coordinateLocation.longitude;
+  }
+
   return entry;
 }
 
@@ -131,6 +169,11 @@ function normalizeAliasZone(alias, aliasLocation) {
     aliases: [],
     offsetMinutes: offsetMinutes(alias),
   };
+
+  if (aliasLocation.latitude !== undefined) {
+    entry.latitude = aliasLocation.latitude;
+    entry.longitude = aliasLocation.longitude;
+  }
 
   if (aliasLocation.comment) {
     entry.comment = aliasLocation.comment;
@@ -195,7 +238,7 @@ async function main() {
 
   const canonicalZones = source.zones
     .filter((zone) => zone.location && typeof zone.location === 'object')
-    .map(normalizeZone);
+    .map((zone) => normalizeZone(zone, locationsByZoneId));
   const aliasZones = locationBackedAliasZones(canonicalZones, locationsByZoneId);
   const prunedCanonicalZones = removeLocationBackedAliases(canonicalZones, aliasZones);
   const output = {
