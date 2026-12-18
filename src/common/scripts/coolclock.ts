@@ -36,7 +36,11 @@ export interface CoolClockOptions {
   showDigital?: boolean;
   logClock?: boolean;
   logClockRev?: boolean;
+  dayNight?: 'day' | 'night' | null;
 }
+
+const DAY_TONE_FILL = 'rgba(255, 196, 61, 0.14)';
+const NIGHT_TONE_FILL = 'rgba(33, 46, 98, 0.22)';
 
 export const DEFAULT_SKINS: Record<string, Skin> = {
   swissRail: {
@@ -113,6 +117,7 @@ export class CoolClock {
   showDigital: boolean;
   logClock: boolean;
   logClockRev: boolean;
+  dayNight: 'day' | 'night' | null;
   tickDelay: number;
   canvas: HTMLCanvasElement;
   ctx: CanvasRenderingContext2D;
@@ -127,6 +132,7 @@ export class CoolClock {
     this.showDigital = options.showDigital ?? false;
     this.logClock = options.logClock ?? false;
     this.logClockRev = options.logClockRev ?? false;
+    this.dayNight = options.dayNight ?? null;
 
     this.tickDelay = CoolClock.config[this.showSecondHand ? 'tickDelay' : 'longTickDelay'];
 
@@ -151,6 +157,11 @@ export class CoolClock {
 
   setOffset(gmtOffset: number | null): this {
     this.gmtOffset = gmtOffset;
+    return this;
+  }
+
+  setDayNight(value: 'day' | 'night' | null): this {
+    this.dayNight = value;
     return this;
   }
 
@@ -254,6 +265,16 @@ export class CoolClock {
     if (!skin) skin = CoolClock.config.skins[CoolClock.config.defaultSkin];
 
     this.ctx.clearRect(0, 0, this.renderRadius * 2, this.renderRadius * 2);
+
+    if (this.dayNight) {
+      this.fullCircleAt(this.renderRadius, this.renderRadius, {
+        lineWidth: 0,
+        radius: this.renderRadius,
+        color: 'transparent',
+        alpha: 1,
+        fillColor: this.dayNight === 'day' ? DAY_TONE_FILL : NIGHT_TONE_FILL,
+      });
+    }
 
     if (skin.outerBorder) {
       this.fullCircleAt(this.renderRadius, this.renderRadius, skin.outerBorder);
