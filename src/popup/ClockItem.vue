@@ -5,6 +5,8 @@ import WorldClocks from '@/common/scripts/world-clocks';
 import IanaLocale from '@/common/scripts/locale/iana-locale';
 import { toShortDateString, toLocaleShortTimeString } from '@/common/scripts/time-utils';
 import { getDigitalClockFontOption } from '@/common/scripts/digital-clock-fonts';
+import { findTimeZoneEntry } from '@/common/scripts/time-zones';
+import { isDaytime } from '@/common/scripts/sun-position';
 import TimeZonePicker from './TimeZonePicker.vue';
 
 const props = defineProps<{
@@ -21,6 +23,7 @@ const props = defineProps<{
   digitalClockFont: string;
   digitalClockFontBold: boolean;
   editMode: boolean;
+  showDayNight: boolean;
 }>();
 
 const emit = defineEmits<{
@@ -40,14 +43,26 @@ const digitalClockFontFamily = computed(
   () => getDigitalClockFontOption(props.digitalClockFont).fontFamily,
 );
 const digitalClockFontWeight = computed(() => (props.digitalClockFontBold ? 'bold' : 'normal'));
+const isDaytimeNow = ref(true);
 
 let timerId: ReturnType<typeof setInterval> | null = null;
+
+function resolveIsDaytime(now: Date): boolean {
+  const entry = findTimeZoneEntry(props.locale.zoneId);
+  if (entry && entry.latitude !== undefined && entry.longitude !== undefined) {
+    return isDaytime(now, entry.latitude, entry.longitude);
+  }
+  const localHour = props.locale.currentTime(now).getHours();
+  return localHour >= 6 && localHour < 18;
+}
 
 const updateTime = () => {
   const now = new Date();
   const lt = props.locale.currentTime(now);
+  isDaytimeNow.value = resolveIsDaytime(now);
   if (coolClock.value) {
     coolClock.value.setOffset(props.locale.currentOffsetHours(now));
+    coolClock.value.setDayNight(props.showDayNight ? (isDaytimeNow.value ? 'day' : 'night') : null);
   }
   digitalTimeStr.value = toLocaleShortTimeString(
     lt,
@@ -115,6 +130,16 @@ watch(
 );
 
 watch(
+  () => props.showDayNight,
+  () => {
+    if (coolClock.value) {
+      coolClock.value.setDayNight(props.showDayNight ? (isDaytimeNow.value ? 'day' : 'night') : null);
+      coolClock.value.refreshDisplay();
+    }
+  },
+);
+
+watch(
   () => props.locale.zoneId,
   () => {
     if (coolClock.value) {
@@ -169,6 +194,9 @@ const updateZoneId = (zoneId: string) => {
       @keydown.esc="cancelEditLabel"
       @blur="submitLabel"
     />
+    <span v-if="showDayNight" class="day-night-icon" aria-hidden="true">{{
+      isDaytimeNow ? '☀️' : '🌙'
+    }}</span>
 
     <canvas v-show="showAnalogClock" ref="canvasRef" class="analog-clock"></canvas>
 
@@ -317,6 +345,12 @@ input[type='text'].label-input {
     border: 1px solid $color-border;
     @include border-radius(3px);
   }
+}
+.day-night-icon {
+  display: inline-block;
+  font-size: 0.9em;
+  line-height: 1;
+  margin: 0 0 2px;
 }
 input[type='text'].label-input {
   border: 0;
