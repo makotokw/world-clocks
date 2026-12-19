@@ -82,7 +82,7 @@ export function timeZoneCityName(zoneId: string): string {
 }
 
 export function findTimeZoneEntry(zoneId: string): TimeZoneEntry | undefined {
-  return timeZones.find((entry) => entry.id === zoneId);
+  return timeZones.find((entry) => entry.id === zoneId || entry.aliases.includes(zoneId));
 }
 
 export function formatTimeZoneLabel(entry: TimeZoneEntry): string {

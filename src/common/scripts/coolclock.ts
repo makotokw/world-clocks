@@ -266,18 +266,28 @@ export class CoolClock {
 
     this.ctx.clearRect(0, 0, this.renderRadius * 2, this.renderRadius * 2);
 
+    if (skin.outerBorder) {
+      this.fullCircleAt(this.renderRadius, this.renderRadius, skin.outerBorder);
+    }
+
     if (this.dayNight) {
+      // Match the tone's radius to the skin's actual visible face: a thin
+      // ring border (e.g. chunkySwiss) leaves its outer edge at
+      // radius + lineWidth / 2, while a thick stroke used as an opaque face
+      // fill (e.g. classic) has that same outer edge as its visible
+      // boundary. Painting after outerBorder (instead of before) keeps the
+      // tone visible as a tint over an opaque face instead of being hidden
+      // under it.
+      const faceRadius = skin.outerBorder
+        ? Math.min(this.renderRadius, skin.outerBorder.radius! + skin.outerBorder.lineWidth / 2)
+        : this.renderRadius;
       this.fullCircleAt(this.renderRadius, this.renderRadius, {
         lineWidth: 0,
-        radius: this.renderRadius,
+        radius: faceRadius,
         color: 'transparent',
         alpha: 1,
         fillColor: this.dayNight === 'day' ? DAY_TONE_FILL : NIGHT_TONE_FILL,
       });
-    }
-
-    if (skin.outerBorder) {
-      this.fullCircleAt(this.renderRadius, this.renderRadius, skin.outerBorder);
     }
 
     for (let i = 0; i < 60; i++) {
