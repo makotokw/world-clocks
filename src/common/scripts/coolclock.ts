@@ -36,7 +36,7 @@ export interface CoolClockOptions {
   showDigital?: boolean;
   logClock?: boolean;
   logClockRev?: boolean;
-  dayNight?: 'day' | 'night' | null;
+  faceTone?: 'day' | 'night' | null;
 }
 
 const DAY_TONE_FILL = 'rgba(255, 196, 61, 0.14)';
@@ -117,7 +117,7 @@ export class CoolClock {
   showDigital: boolean;
   logClock: boolean;
   logClockRev: boolean;
-  dayNight: 'day' | 'night' | null;
+  faceTone: 'day' | 'night' | null;
   tickDelay: number;
   canvas: HTMLCanvasElement;
   ctx: CanvasRenderingContext2D;
@@ -132,7 +132,7 @@ export class CoolClock {
     this.showDigital = options.showDigital ?? false;
     this.logClock = options.logClock ?? false;
     this.logClockRev = options.logClockRev ?? false;
-    this.dayNight = options.dayNight ?? null;
+    this.faceTone = options.faceTone ?? null;
 
     this.tickDelay = CoolClock.config[this.showSecondHand ? 'tickDelay' : 'longTickDelay'];
 
@@ -160,8 +160,8 @@ export class CoolClock {
     return this;
   }
 
-  setDayNight(value: 'day' | 'night' | null): this {
-    this.dayNight = value;
+  setFaceTone(value: 'day' | 'night' | null): this {
+    this.faceTone = value;
     return this;
   }
 
@@ -270,7 +270,7 @@ export class CoolClock {
       this.fullCircleAt(this.renderRadius, this.renderRadius, skin.outerBorder);
     }
 
-    if (this.dayNight) {
+    if (this.faceTone) {
       // Match the tone's radius to the skin's actual visible face: a thin
       // ring border (e.g. chunkySwiss) leaves its outer edge at
       // radius + lineWidth / 2, while a thick stroke used as an opaque face
@@ -286,7 +286,7 @@ export class CoolClock {
         radius: faceRadius,
         color: 'transparent',
         alpha: 1,
-        fillColor: this.dayNight === 'day' ? DAY_TONE_FILL : NIGHT_TONE_FILL,
+        fillColor: this.faceTone === 'day' ? DAY_TONE_FILL : NIGHT_TONE_FILL,
       });
     }
 

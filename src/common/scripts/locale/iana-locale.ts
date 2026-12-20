@@ -1,3 +1,6 @@
+import { findTimeZoneEntry } from '@/common/scripts/time-zones';
+import { isDaytime as calculateIsDaytime } from '@/common/scripts/sun-position';
+
 // Numeric calendar fields parsed from Intl.DateTimeFormat#formatToParts.
 // These match JavaScript Date constructor inputs except month is still 1-based
 // here because it mirrors the formatted calendar value; callers subtract 1 when
@@ -121,5 +124,20 @@ export default class IanaLocale {
     const parts = safeFormatParts(this.zoneId, now);
     const zonedTimestamp = partsToUtcTimestamp(parts, now.getMilliseconds());
     return (zonedTimestamp - now.getTime()) / (60 * 60 * 1000);
+  }
+
+  /**
+   * Whether it is currently daytime in this zone. Uses real sunrise/sunset
+   * when the catalog has coordinates for this zone; otherwise falls back to
+   * a crude 6-18 local-hour heuristic (e.g. for 'UTC' or a zone dropped from
+   * the catalog).
+   */
+  isDaytime(now: Date = new Date()): boolean {
+    const entry = findTimeZoneEntry(this.zoneId);
+    if (entry && entry.latitude !== undefined && entry.longitude !== undefined) {
+      return calculateIsDaytime(now, entry.latitude, entry.longitude);
+    }
+    const localHour = this.currentTime(now).getHours();
+    return localHour >= 6 && localHour < 18;
   }
 }
