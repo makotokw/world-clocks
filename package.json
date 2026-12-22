@@ -25,7 +25,8 @@
     "vuedraggable": "^4.1.0"
   },
   "resolutions": {
-    "tar": "^8.0.0"
+    "tar": "^8.0.0",
+    "css-what": "^8.1.0"
   },
   "devDependencies": {
     "@crxjs/vite-plugin": "^2.7.1",
