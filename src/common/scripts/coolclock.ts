@@ -39,7 +39,6 @@ export interface CoolClockOptions {
   faceTone?: 'day' | 'night' | null;
 }
 
-const DAY_TONE_FILL = 'rgba(255, 196, 61, 0.14)';
 const NIGHT_TONE_FILL = 'rgba(33, 46, 98, 0.22)';
 
 export const DEFAULT_SKINS: Record<string, Skin> = {
@@ -270,7 +269,7 @@ export class CoolClock {
       this.fullCircleAt(this.renderRadius, this.renderRadius, skin.outerBorder);
     }
 
-    if (this.faceTone) {
+    if (this.faceTone === 'night') {
       // Match the tone's radius to the skin's actual visible face: a thin
       // ring border (e.g. chunkySwiss) leaves its outer edge at
       // radius + lineWidth / 2, while a thick stroke used as an opaque face
@@ -286,7 +285,7 @@ export class CoolClock {
         radius: faceRadius,
         color: 'transparent',
         alpha: 1,
-        fillColor: this.faceTone === 'day' ? DAY_TONE_FILL : NIGHT_TONE_FILL,
+        fillColor: NIGHT_TONE_FILL,
       });
     }
 

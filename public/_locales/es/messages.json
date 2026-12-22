@@ -32,6 +32,7 @@
   "SHOW_SECOND_HAND_LABEL": { "message": "Mostrar segundero" },
   "SHOW_ANALOG_CLOCK_LABEL": { "message": "Mostrar reloj analógico" },
   "SHOW_DAY_NIGHT_LABEL": { "message": "Mostrar día/noche" },
+  "SHOW_DAY_NIGHT_ICON_LABEL": { "message": "Mostrar icono de día/noche" },
   "SHOW_DIGITAL_CLOCK_LABEL": { "message": "Mostrar reloj digital" },
   "DIGITAL_CLOCK_24H": { "message": "Usar formato de 24 horas" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Mostrar segundos" },

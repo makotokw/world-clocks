@@ -32,6 +32,7 @@
   "SHOW_SECOND_HAND_LABEL": { "message": "Afficher la trotteuse" },
   "SHOW_ANALOG_CLOCK_LABEL": { "message": "Afficher l'horloge analogique" },
   "SHOW_DAY_NIGHT_LABEL": { "message": "Afficher jour/nuit" },
+  "SHOW_DAY_NIGHT_ICON_LABEL": { "message": "Afficher l'icône jour/nuit" },
   "SHOW_DIGITAL_CLOCK_LABEL": { "message": "Afficher l'horloge numérique" },
   "DIGITAL_CLOCK_24H": { "message": "Utiliser le format 24 heures" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Afficher les secondes" },

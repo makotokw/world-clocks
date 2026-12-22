@@ -21,7 +21,8 @@ const props = defineProps<{
   digitalClockFont: string;
   digitalClockFontBold: boolean;
   editMode: boolean;
-  showDayNight: boolean;
+  showDayNightTone: boolean;
+  showDayNightIcon: boolean;
 }>();
 
 const emit = defineEmits<{
@@ -51,7 +52,10 @@ const updateTime = () => {
   isDaytimeNow.value = props.locale.isDaytime(now);
   if (coolClock.value) {
     coolClock.value.setOffset(props.locale.currentOffsetHours(now));
-    coolClock.value.setFaceTone(props.showDayNight ? (isDaytimeNow.value ? 'day' : 'night') : null);
+    coolClock.value.setFaceTone(
+      props.showDayNightTone ? (isDaytimeNow.value ? 'day' : 'night') : null,
+    );
+    coolClock.value.refreshDisplay();
   }
   digitalTimeStr.value = toLocaleShortTimeString(
     lt,
@@ -119,10 +123,12 @@ watch(
 );
 
 watch(
-  () => props.showDayNight,
+  () => props.showDayNightTone,
   () => {
     if (coolClock.value) {
-      coolClock.value.setFaceTone(props.showDayNight ? (isDaytimeNow.value ? 'day' : 'night') : null);
+      coolClock.value.setFaceTone(
+        props.showDayNightTone ? (isDaytimeNow.value ? 'day' : 'night') : null,
+      );
       coolClock.value.refreshDisplay();
     }
   },
@@ -183,7 +189,7 @@ const updateZoneId = (zoneId: string) => {
       @keydown.esc="cancelEditLabel"
       @blur="submitLabel"
     />
-    <span v-if="showDayNight" class="day-night-icon" aria-hidden="true">{{
+    <span v-if="showDayNightIcon" class="day-night-icon" aria-hidden="true">{{
       isDaytimeNow ? '☀️' : '🌙'
     }}</span>
 
