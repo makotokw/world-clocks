@@ -63,17 +63,21 @@ export function getSunTimes(date: Date, latitude: number, longitude: number): Su
 const MS_PER_DAY = 86400000;
 
 export function isDaytime(date: Date, latitude: number, longitude: number): boolean {
-  // getSunTimes() anchors its sunrise/sunset pair to the UTC calendar day of
-  // the date it is given. For locations whose local calendar day differs
-  // from the UTC calendar day of `date` (any offset far enough from UTC+0,
-  // which includes most real timezones at some hour of the day), the pair
-  // for `date`'s own UTC day does not necessarily bracket `date`. Checking
-  // the UTC day before and after as well finds whichever day's pair does.
-  for (const dayOffset of [0, -1, 1]) {
+  // alwaysDay/alwaysNight depend only on latitude and declination at this
+  // instant, never on longitude, so a neighboring day's verdict must never
+  // override `date`'s own.
+  const today = getSunTimes(date, latitude, longitude);
+  if (today.alwaysDay) return true;
+  if (today.alwaysNight) return false;
+  if (today.sunriseUtc && today.sunsetUtc && date >= today.sunriseUtc && date < today.sunsetUtc) {
+    return true;
+  }
+
+  // getSunTimes() anchors its pair to `date`'s UTC day, which may not
+  // bracket `date` for other UTC offsets; check the adjacent UTC days too.
+  for (const dayOffset of [-1, 1]) {
     const candidate = new Date(date.getTime() + dayOffset * MS_PER_DAY);
     const times = getSunTimes(candidate, latitude, longitude);
-    if (times.alwaysDay) return true;
-    if (times.alwaysNight) continue;
     if (times.sunriseUtc && times.sunsetUtc && date >= times.sunriseUtc && date < times.sunsetUtc) {
       return true;
     }
