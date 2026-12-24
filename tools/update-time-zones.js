@@ -4,6 +4,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
+import prettier from 'prettier';
 
 const SOURCE_URL = 'https://nodatime.org/TimeZones?format=json';
 const ZONE_TAB_URL = 'https://data.iana.org/time-zones/tzdb/zone.tab';
@@ -246,8 +247,14 @@ async function main() {
     zones: sortZones([...prunedCanonicalZones, ...aliasZones]),
   };
 
+  const prettierConfig = (await prettier.resolveConfig(OUTPUT_PATH)) ?? {};
+  const formatted = await prettier.format(JSON.stringify(output), {
+    ...prettierConfig,
+    filepath: OUTPUT_PATH,
+  });
+
   await mkdir(dirname(OUTPUT_PATH), { recursive: true });
-  await writeFile(OUTPUT_PATH, `${JSON.stringify(output, null, 2)}\n`);
+  await writeFile(OUTPUT_PATH, formatted);
 
   console.log(`Wrote ${output.zones.length} time zones from TZDB ${tzdbVersion}`);
   console.log(OUTPUT_PATH);
