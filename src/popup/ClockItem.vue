@@ -42,7 +42,13 @@ const digitalClockFontFamily = computed(
   () => getDigitalClockFontOption(props.digitalClockFont).fontFamily,
 );
 const digitalClockFontWeight = computed(() => (props.digitalClockFontBold ? 'bold' : 'normal'));
+const digitalClockStyle = computed(() => ({
+  fontSize: props.digitalClockFontSize + 'px',
+  fontFamily: digitalClockFontFamily.value,
+  fontWeight: digitalClockFontWeight.value,
+}));
 const isDaytimeNow = ref(true);
+const dayNightIcon = computed(() => (isDaytimeNow.value ? '☀️' : '🌙'));
 
 let timerId: ReturnType<typeof setInterval> | null = null;
 
@@ -189,32 +195,16 @@ const updateZoneId = (zoneId: string) => {
       @keydown.esc="cancelEditLabel"
       @blur="submitLabel"
     />
-    <span v-if="showDayNightIcon" class="day-night-icon" aria-hidden="true">{{
-      isDaytimeNow ? '☀️' : '🌙'
-    }}</span>
 
     <canvas v-show="showAnalogClock" ref="canvasRef" class="analog-clock"></canvas>
 
-    <span
-      v-show="showDigitalClock"
-      class="digital-clock"
-      :style="{
-        fontSize: digitalClockFontSize + 'px',
-        fontFamily: digitalClockFontFamily,
-        fontWeight: digitalClockFontWeight,
-      }"
-      >{{ digitalTimeStr }}</span
-    >
-    <span
-      v-show="showDate"
-      class="date"
-      :style="{
-        fontSize: digitalClockFontSize + 'px',
-        fontFamily: digitalClockFontFamily,
-        fontWeight: digitalClockFontWeight,
-      }"
-      >{{ dateStr }}</span
-    >
+    <div v-show="showDigitalClock" class="digital-row">
+      <span class="digital-clock" :style="digitalClockStyle">{{ digitalTimeStr }}</span>
+      <span v-if="showDayNightIcon" class="day-night-icon" aria-hidden="true">{{
+        dayNightIcon
+      }}</span>
+    </div>
+    <span v-show="showDate" class="date" :style="digitalClockStyle">{{ dateStr }}</span>
 
     <div v-if="editMode" class="edit-controls">
       <TimeZonePicker :model-value="locale.zoneId" @update:model-value="updateZoneId" />
@@ -334,18 +324,13 @@ input[type='text'].label-input {
   width: 100%;
 }
 .label {
+  white-space: nowrap;
   text-overflow: ellipsis;
   .is-edit-mode & {
     cursor: pointer;
     border: 1px solid $color-border;
     @include border-radius(3px);
   }
-}
-.day-night-icon {
-  display: inline-block;
-  font-size: 0.9em;
-  line-height: 1;
-  margin: 0 0 2px;
 }
 input[type='text'].label-input {
   border: 0;
@@ -362,6 +347,12 @@ input[type='text'].label-input {
   padding-right: 2px;
 }
 
+.digital-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
 .digital-clock,
 .date {
   margin-top: 2px;
@@ -371,6 +362,10 @@ input[type='text'].label-input {
 .digital-clock {
   font-size: 10px;
   font-variant-numeric: tabular-nums;
+}
+.day-night-icon {
+  font-size: 0.85em;
+  line-height: 1;
 }
 
 .remove-button {

@@ -41,7 +41,7 @@ const showDigitalClockSeconds = ref(
 );
 const showDate = ref(WorldClocks.pref.get('showDate', 'true') !== 'false');
 const showDayNightTone = ref(WorldClocks.pref.get('showDayNightTone', 'true') !== 'false');
-const showDayNightIcon = ref(WorldClocks.pref.get('showDayNightIcon', 'false') === 'true');
+const showDayNightIcon = ref(WorldClocks.pref.get('showDayNightIcon', 'true') !== 'false');
 const showFooter = ref(WorldClocks.pref.get('showFooter', 'true') !== 'false');
 const column = ref(WorldClocks.pref.get('column', 4));
 const isEditMode = ref(false);
@@ -239,10 +239,6 @@ const availableSkins = Object.keys(CoolClock.config.skins);
                   <input v-model="showDayNightTone" type="checkbox" />
                   {{ t('SHOW_DAY_NIGHT_LABEL') }}
                 </label>
-                <label class="checkbox-label">
-                  <input v-model="showDayNightIcon" type="checkbox" />
-                  {{ t('SHOW_DAY_NIGHT_ICON_LABEL') }}
-                </label>
               </div>
             </div>
           </fieldset>
@@ -299,6 +295,10 @@ const availableSkins = Object.keys(CoolClock.config.skins);
                 <label class="checkbox-label">
                   <input v-model="showDate" type="checkbox" />
                   {{ t('SHOW_DATE_LABEL') }}
+                </label>
+                <label class="checkbox-label">
+                  <input v-model="showDayNightIcon" type="checkbox" />
+                  {{ t('SHOW_DAY_NIGHT_ICON_LABEL') }}
                 </label>
               </div>
             </div>
