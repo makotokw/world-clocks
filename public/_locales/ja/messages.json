@@ -31,6 +31,8 @@
   "DETAIL_LABEL": { "message": "詳細" },
   "SHOW_SECOND_HAND_LABEL": { "message": "秒針の表示" },
   "SHOW_ANALOG_CLOCK_LABEL": { "message": "アナログ時計の表示" },
+  "SHOW_DAY_NIGHT_LABEL": { "message": "昼夜の表示" },
+  "SHOW_DAY_NIGHT_ICON_LABEL": { "message": "昼夜アイコンを表示" },
   "SHOW_DIGITAL_CLOCK_LABEL": { "message": "デジタル時計の表示" },
   "DIGITAL_CLOCK_24H": { "message": "24時間表記にする" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "秒を表示" },

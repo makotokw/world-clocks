@@ -31,6 +31,8 @@
   "DETAIL_LABEL": { "message": "Detail" },
   "SHOW_SECOND_HAND_LABEL": { "message": "Show Second Hand" },
   "SHOW_ANALOG_CLOCK_LABEL": { "message": "Show Analog Clock" },
+  "SHOW_DAY_NIGHT_LABEL": { "message": "Show Day/Night" },
+  "SHOW_DAY_NIGHT_ICON_LABEL": { "message": "Show Day/Night Icon" },
   "SHOW_DIGITAL_CLOCK_LABEL": { "message": "Show Digital Clock" },
   "DIGITAL_CLOCK_24H": { "message": "Use 24h" },
   "SHOW_DIGITAL_CLOCK_SECONDS_LABEL": { "message": "Show Seconds" },

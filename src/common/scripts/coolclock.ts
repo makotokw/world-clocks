@@ -36,7 +36,10 @@ export interface CoolClockOptions {
   showDigital?: boolean;
   logClock?: boolean;
   logClockRev?: boolean;
+  faceTone?: 'day' | 'night' | null;
 }
+
+const NIGHT_TONE_FILL = 'rgba(33, 46, 98, 0.22)';
 
 export const DEFAULT_SKINS: Record<string, Skin> = {
   swissRail: {
@@ -113,6 +116,7 @@ export class CoolClock {
   showDigital: boolean;
   logClock: boolean;
   logClockRev: boolean;
+  faceTone: 'day' | 'night' | null;
   tickDelay: number;
   canvas: HTMLCanvasElement;
   ctx: CanvasRenderingContext2D;
@@ -127,6 +131,7 @@ export class CoolClock {
     this.showDigital = options.showDigital ?? false;
     this.logClock = options.logClock ?? false;
     this.logClockRev = options.logClockRev ?? false;
+    this.faceTone = options.faceTone ?? null;
 
     this.tickDelay = CoolClock.config[this.showSecondHand ? 'tickDelay' : 'longTickDelay'];
 
@@ -151,6 +156,11 @@ export class CoolClock {
 
   setOffset(gmtOffset: number | null): this {
     this.gmtOffset = gmtOffset;
+    return this;
+  }
+
+  setFaceTone(value: 'day' | 'night' | null): this {
+    this.faceTone = value;
     return this;
   }
 
@@ -257,6 +267,26 @@ export class CoolClock {
 
     if (skin.outerBorder) {
       this.fullCircleAt(this.renderRadius, this.renderRadius, skin.outerBorder);
+    }
+
+    if (this.faceTone === 'night') {
+      // Match the tone's radius to the skin's actual visible face: a thin
+      // ring border (e.g. chunkySwiss) leaves its outer edge at
+      // radius + lineWidth / 2, while a thick stroke used as an opaque face
+      // fill (e.g. classic) has that same outer edge as its visible
+      // boundary. Painting after outerBorder (instead of before) keeps the
+      // tone visible as a tint over an opaque face instead of being hidden
+      // under it.
+      const faceRadius = skin.outerBorder
+        ? Math.min(this.renderRadius, skin.outerBorder.radius! + skin.outerBorder.lineWidth / 2)
+        : this.renderRadius;
+      this.fullCircleAt(this.renderRadius, this.renderRadius, {
+        lineWidth: 0,
+        radius: faceRadius,
+        color: 'transparent',
+        alpha: 1,
+        fillColor: NIGHT_TONE_FILL,
+      });
     }
 
     for (let i = 0; i < 60; i++) {

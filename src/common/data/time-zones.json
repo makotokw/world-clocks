@@ -1,5 +1,5 @@
 {
-  "tzdbVersion": "2026c",
+  "tzdbVersion": "2026f",
   "zones": [
     {
       "id": "Africa/Abidjan",
@@ -11,7 +11,9 @@
       ],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 5.316666666666666,
+      "longitude": -4.033333333333333
     },
     {
       "id": "Africa/Accra",
@@ -20,7 +22,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 5.55,
+      "longitude": -0.21666666666666667
     },
     {
       "id": "Africa/Addis_Ababa",
@@ -29,7 +33,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 9.033333333333333,
+      "longitude": 38.7
     },
     {
       "id": "Africa/Algiers",
@@ -38,7 +44,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 36.78333333333333,
+      "longitude": 3.05
     },
     {
       "id": "Africa/Asmara",
@@ -47,7 +55,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 15.333333333333334,
+      "longitude": 38.88333333333333
     },
     {
       "id": "Africa/Bamako",
@@ -56,7 +66,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 12.65,
+      "longitude": -8
     },
     {
       "id": "Africa/Bangui",
@@ -65,7 +77,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 4.366666666666666,
+      "longitude": 18.583333333333332
     },
     {
       "id": "Africa/Banjul",
@@ -74,7 +88,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 13.466666666666667,
+      "longitude": -16.65
     },
     {
       "id": "Africa/Bissau",
@@ -83,7 +99,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 11.85,
+      "longitude": -15.583333333333334
     },
     {
       "id": "Africa/Blantyre",
@@ -92,7 +110,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -15.783333333333333,
+      "longitude": 35
     },
     {
       "id": "Africa/Brazzaville",
@@ -101,7 +121,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": -4.266666666666667,
+      "longitude": 15.283333333333333
     },
     {
       "id": "Africa/Bujumbura",
@@ -110,7 +132,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -3.3833333333333333,
+      "longitude": 29.366666666666667
     },
     {
       "id": "Africa/Cairo",
@@ -122,7 +146,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 30.05,
+      "longitude": 31.25
     },
     {
       "id": "Africa/Casablanca",
@@ -131,18 +157,22 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 33.65,
+      "longitude": -7.583333333333333
     },
     {
       "id": "Africa/Ceuta",
       "country": "Spain",
       "countryCode": "ES",
       "aliases": [],
-      "comment": "Ceuta, Melilla",
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "comment": "Ceuta, Melilla",
+      "latitude": 35.88333333333333,
+      "longitude": -5.316666666666666
     },
     {
       "id": "Africa/Conakry",
@@ -151,7 +181,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 9.516666666666667,
+      "longitude": -13.716666666666667
     },
     {
       "id": "Africa/Dakar",
@@ -160,7 +192,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 14.666666666666666,
+      "longitude": -17.433333333333334
     },
     {
       "id": "Africa/Dar_es_Salaam",
@@ -169,7 +203,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": -6.8,
+      "longitude": 39.28333333333333
     },
     {
       "id": "Africa/Djibouti",
@@ -178,7 +214,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 11.6,
+      "longitude": 43.15
     },
     {
       "id": "Africa/Douala",
@@ -187,7 +225,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 4.05,
+      "longitude": 9.7
     },
     {
       "id": "Africa/El_Aaiun",
@@ -196,7 +236,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 27.15,
+      "longitude": -13.2
     },
     {
       "id": "Africa/Freetown",
@@ -205,7 +247,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 8.5,
+      "longitude": -13.25
     },
     {
       "id": "Africa/Gaborone",
@@ -214,7 +258,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -24.65,
+      "longitude": 25.916666666666668
     },
     {
       "id": "Africa/Harare",
@@ -223,7 +269,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -17.833333333333332,
+      "longitude": 31.05
     },
     {
       "id": "Africa/Johannesburg",
@@ -232,7 +280,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -26.25,
+      "longitude": 28
     },
     {
       "id": "Africa/Juba",
@@ -241,7 +291,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": 4.85,
+      "longitude": 31.616666666666667
     },
     {
       "id": "Africa/Kampala",
@@ -250,7 +302,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 0.31666666666666665,
+      "longitude": 32.416666666666664
     },
     {
       "id": "Africa/Khartoum",
@@ -259,7 +313,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": 15.6,
+      "longitude": 32.53333333333333
     },
     {
       "id": "Africa/Kigali",
@@ -268,17 +324,21 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -1.95,
+      "longitude": 30.066666666666666
     },
     {
       "id": "Africa/Kinshasa",
       "country": "Congo - Kinshasa",
       "countryCode": "CD",
       "aliases": [],
-      "comment": "Dem. Rep. of Congo (west)",
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": -4.3,
+      "longitude": 15.3,
+      "comment": "Dem. Rep. of Congo (west)"
     },
     {
       "id": "Africa/Lagos",
@@ -287,7 +347,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 6.45,
+      "longitude": 3.4
     },
     {
       "id": "Africa/Libreville",
@@ -296,7 +358,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 0.38333333333333336,
+      "longitude": 9.45
     },
     {
       "id": "Africa/Lome",
@@ -305,7 +369,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 6.133333333333334,
+      "longitude": 1.2166666666666668
     },
     {
       "id": "Africa/Luanda",
@@ -314,17 +380,21 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": -8.8,
+      "longitude": 13.233333333333333
     },
     {
       "id": "Africa/Lubumbashi",
       "country": "Congo - Kinshasa",
       "countryCode": "CD",
       "aliases": [],
-      "comment": "Dem. Rep. of Congo (east)",
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -11.666666666666666,
+      "longitude": 27.466666666666665,
+      "comment": "Dem. Rep. of Congo (east)"
     },
     {
       "id": "Africa/Lusaka",
@@ -333,7 +403,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -15.416666666666666,
+      "longitude": 28.283333333333335
     },
     {
       "id": "Africa/Malabo",
@@ -342,7 +414,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 3.75,
+      "longitude": 8.783333333333333
     },
     {
       "id": "Africa/Maputo",
@@ -351,7 +425,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -25.966666666666665,
+      "longitude": 32.583333333333336
     },
     {
       "id": "Africa/Maseru",
@@ -360,7 +436,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -29.466666666666665,
+      "longitude": 27.5
     },
     {
       "id": "Africa/Mbabane",
@@ -369,7 +447,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -26.3,
+      "longitude": 31.1
     },
     {
       "id": "Africa/Mogadishu",
@@ -378,7 +458,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 2.066666666666667,
+      "longitude": 45.36666666666667
     },
     {
       "id": "Africa/Monrovia",
@@ -387,7 +469,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 6.3,
+      "longitude": -10.783333333333333
     },
     {
       "id": "Africa/Nairobi",
@@ -398,7 +482,9 @@
       ],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": -1.2833333333333332,
+      "longitude": 36.81666666666667
     },
     {
       "id": "Africa/Ndjamena",
@@ -407,7 +493,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 12.116666666666667,
+      "longitude": 15.05
     },
     {
       "id": "Africa/Niamey",
@@ -416,7 +504,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 13.516666666666667,
+      "longitude": 2.1166666666666667
     },
     {
       "id": "Africa/Nouakchott",
@@ -425,7 +515,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 18.1,
+      "longitude": -15.95
     },
     {
       "id": "Africa/Ouagadougou",
@@ -434,7 +526,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 12.366666666666667,
+      "longitude": -1.5166666666666666
     },
     {
       "id": "Africa/Porto-Novo",
@@ -443,7 +537,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 6.483333333333333,
+      "longitude": 2.6166666666666667
     },
     {
       "id": "Africa/Sao_Tome",
@@ -452,7 +548,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 0.3333333333333333,
+      "longitude": 6.733333333333333
     },
     {
       "id": "Africa/Tripoli",
@@ -463,7 +561,9 @@
       ],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": 32.9,
+      "longitude": 13.183333333333334
     },
     {
       "id": "Africa/Tunis",
@@ -472,7 +572,9 @@
       "aliases": [],
       "offsetMinutes": [
         60
-      ]
+      ],
+      "latitude": 36.8,
+      "longitude": 10.183333333333334
     },
     {
       "id": "Africa/Windhoek",
@@ -481,7 +583,9 @@
       "aliases": [],
       "offsetMinutes": [
         120
-      ]
+      ],
+      "latitude": -22.566666666666666,
+      "longitude": 17.1
     },
     {
       "id": "America/Adak",
@@ -491,11 +595,13 @@
         "America/Atka",
         "US/Aleutian"
       ],
-      "comment": "Alaska - western Aleutians",
       "offsetMinutes": [
         -600,
         -540
-      ]
+      ],
+      "comment": "Alaska - western Aleutians",
+      "latitude": 51.88,
+      "longitude": -176.65805555555556
     },
     {
       "id": "America/Anchorage",
@@ -504,11 +610,13 @@
       "aliases": [
         "US/Alaska"
       ],
-      "comment": "Alaska (most areas)",
       "offsetMinutes": [
         -540,
         -480
-      ]
+      ],
+      "comment": "Alaska (most areas)",
+      "latitude": 61.21805555555556,
+      "longitude": -149.90027777777777
     },
     {
       "id": "America/Anguilla",
@@ -517,7 +625,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 18.2,
+      "longitude": -63.06666666666667
     },
     {
       "id": "America/Antigua",
@@ -526,17 +636,21 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 17.05,
+      "longitude": -61.8
     },
     {
       "id": "America/Araguaina",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Tocantins",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Tocantins",
+      "latitude": -7.2,
+      "longitude": -48.2
     },
     {
       "id": "America/Argentina/Buenos_Aires",
@@ -545,10 +659,12 @@
       "aliases": [
         "America/Buenos_Aires"
       ],
-      "comment": "Buenos Aires (BA, CF)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Buenos Aires (BA, CF)",
+      "latitude": -34.6,
+      "longitude": -58.45
     },
     {
       "id": "America/Argentina/Catamarca",
@@ -558,10 +674,12 @@
         "America/Argentina/ComodRivadavia",
         "America/Catamarca"
       ],
-      "comment": "Catamarca (CT), Chubut (CH)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Catamarca (CT), Chubut (CH)",
+      "latitude": -28.466666666666665,
+      "longitude": -65.78333333333333
     },
     {
       "id": "America/Argentina/Cordoba",
@@ -571,10 +689,12 @@
         "America/Cordoba",
         "America/Rosario"
       ],
-      "comment": "Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF)",
+      "latitude": -31.4,
+      "longitude": -64.18333333333334
     },
     {
       "id": "America/Argentina/Jujuy",
@@ -583,20 +703,24 @@
       "aliases": [
         "America/Jujuy"
       ],
-      "comment": "Jujuy (JY)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Jujuy (JY)",
+      "latitude": -24.183333333333334,
+      "longitude": -65.3
     },
     {
       "id": "America/Argentina/La_Rioja",
       "country": "Argentina",
       "countryCode": "AR",
       "aliases": [],
-      "comment": "La Rioja (LR)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "La Rioja (LR)",
+      "latitude": -29.433333333333334,
+      "longitude": -66.85
     },
     {
       "id": "America/Argentina/Mendoza",
@@ -605,70 +729,84 @@
       "aliases": [
         "America/Mendoza"
       ],
-      "comment": "Mendoza (MZ)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Mendoza (MZ)",
+      "latitude": -32.88333333333333,
+      "longitude": -68.81666666666666
     },
     {
       "id": "America/Argentina/Rio_Gallegos",
       "country": "Argentina",
       "countryCode": "AR",
       "aliases": [],
-      "comment": "Santa Cruz (SC)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Santa Cruz (SC)",
+      "latitude": -51.63333333333333,
+      "longitude": -69.21666666666667
     },
     {
       "id": "America/Argentina/Salta",
       "country": "Argentina",
       "countryCode": "AR",
       "aliases": [],
-      "comment": "Salta (SA, LP, NQ, RN)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Salta (SA, LP, NQ, RN)",
+      "latitude": -24.783333333333335,
+      "longitude": -65.41666666666667
     },
     {
       "id": "America/Argentina/San_Juan",
       "country": "Argentina",
       "countryCode": "AR",
       "aliases": [],
-      "comment": "San Juan (SJ)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "San Juan (SJ)",
+      "latitude": -31.533333333333335,
+      "longitude": -68.51666666666667
     },
     {
       "id": "America/Argentina/San_Luis",
       "country": "Argentina",
       "countryCode": "AR",
       "aliases": [],
-      "comment": "San Luis (SL)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "San Luis (SL)",
+      "latitude": -33.31666666666667,
+      "longitude": -66.35
     },
     {
       "id": "America/Argentina/Tucuman",
       "country": "Argentina",
       "countryCode": "AR",
       "aliases": [],
-      "comment": "Tucuman (TM)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Tucuman (TM)",
+      "latitude": -26.816666666666666,
+      "longitude": -65.21666666666667
     },
     {
       "id": "America/Argentina/Ushuaia",
       "country": "Argentina",
       "countryCode": "AR",
       "aliases": [],
-      "comment": "Tierra del Fuego (TF)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Tierra del Fuego (TF)",
+      "latitude": -54.8,
+      "longitude": -68.3
     },
     {
       "id": "America/Aruba",
@@ -677,7 +815,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 12.5,
+      "longitude": -69.96666666666667
     },
     {
       "id": "America/Asuncion",
@@ -686,37 +826,45 @@
       "aliases": [],
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "latitude": -25.266666666666666,
+      "longitude": -57.666666666666664
     },
     {
       "id": "America/Atikokan",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "EST - ON (Atikokan), NU (Coral H)",
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "latitude": 48.75861111111111,
+      "longitude": -91.62166666666666,
+      "comment": "EST - ON (Atikokan), NU (Coral H)"
     },
     {
       "id": "America/Bahia",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Bahia",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Bahia",
+      "latitude": -12.983333333333333,
+      "longitude": -38.516666666666666
     },
     {
       "id": "America/Bahia_Banderas",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Bahia de Banderas",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "Bahia de Banderas",
+      "latitude": 20.8,
+      "longitude": -105.25
     },
     {
       "id": "America/Barbados",
@@ -725,17 +873,21 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 13.1,
+      "longitude": -59.61666666666667
     },
     {
       "id": "America/Belem",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Para (east), Amapa",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Para (east), Amapa",
+      "latitude": -1.45,
+      "longitude": -48.483333333333334
     },
     {
       "id": "America/Belize",
@@ -744,27 +896,33 @@
       "aliases": [],
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "latitude": 17.5,
+      "longitude": -88.2
     },
     {
       "id": "America/Blanc-Sablon",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "AST - QC (Lower North Shore)",
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 51.416666666666664,
+      "longitude": -57.11666666666667,
+      "comment": "AST - QC (Lower North Shore)"
     },
     {
       "id": "America/Boa_Vista",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Roraima",
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "comment": "Roraima",
+      "latitude": 2.8166666666666664,
+      "longitude": -60.666666666666664
     },
     {
       "id": "America/Bogota",
@@ -773,49 +931,59 @@
       "aliases": [],
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "latitude": 4.6,
+      "longitude": -74.08333333333333
     },
     {
       "id": "America/Boise",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Mountain - ID (south), OR (east)",
       "offsetMinutes": [
         -420,
         -360
-      ]
+      ],
+      "comment": "Mountain - ID (south), OR (east)",
+      "latitude": 43.61361111111111,
+      "longitude": -116.2025
     },
     {
       "id": "America/Cambridge_Bay",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "Mountain - NU (west)",
       "offsetMinutes": [
         -420,
         -360
-      ]
+      ],
+      "comment": "Mountain - NU (west)",
+      "latitude": 69.11388888888888,
+      "longitude": -105.05277777777778
     },
     {
       "id": "America/Campo_Grande",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Mato Grosso do Sul",
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "comment": "Mato Grosso do Sul",
+      "latitude": -20.45,
+      "longitude": -54.61666666666667
     },
     {
       "id": "America/Cancun",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Quintana Roo",
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "comment": "Quintana Roo",
+      "latitude": 21.083333333333332,
+      "longitude": -86.76666666666667
     },
     {
       "id": "America/Caracas",
@@ -824,7 +992,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 10.5,
+      "longitude": -66.93333333333334
     },
     {
       "id": "America/Cayenne",
@@ -833,7 +1003,9 @@
       "aliases": [],
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "latitude": 4.933333333333334,
+      "longitude": -52.333333333333336
     },
     {
       "id": "America/Cayman",
@@ -842,42 +1014,49 @@
       "aliases": [],
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "latitude": 19.3,
+      "longitude": -81.38333333333334
     },
     {
       "id": "America/Chicago",
       "country": "United States",
       "countryCode": "US",
       "aliases": [
-        "CST6CDT",
         "US/Central"
       ],
-      "comment": "Central (most areas)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central (most areas)",
+      "latitude": 41.85,
+      "longitude": -87.65
     },
     {
       "id": "America/Chihuahua",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Chihuahua (most areas)",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "Chihuahua (most areas)",
+      "latitude": 28.633333333333333,
+      "longitude": -106.08333333333333
     },
     {
       "id": "America/Ciudad_Juarez",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Chihuahua (US border - west)",
       "offsetMinutes": [
         -420,
         -360
-      ]
+      ],
+      "comment": "Chihuahua (US border - west)",
+      "latitude": 31.733333333333334,
+      "longitude": -106.48333333333333
     },
     {
       "id": "America/Costa_Rica",
@@ -886,37 +1065,45 @@
       "aliases": [],
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "latitude": 9.933333333333334,
+      "longitude": -84.08333333333333
     },
     {
       "id": "America/Coyhaique",
       "country": "Chile",
       "countryCode": "CL",
       "aliases": [],
-      "comment": "Aysen Region",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Aysen Region",
+      "latitude": -45.56666666666667,
+      "longitude": -72.06666666666666
     },
     {
       "id": "America/Creston",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "MST - BC (Creston)",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "latitude": 49.1,
+      "longitude": -116.51666666666667,
+      "comment": "MST - BC (Creston)"
     },
     {
       "id": "America/Cuiaba",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Mato Grosso",
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "comment": "Mato Grosso",
+      "latitude": -15.583333333333334,
+      "longitude": -56.083333333333336
     },
     {
       "id": "America/Curacao",
@@ -925,37 +1112,45 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 12.183333333333334,
+      "longitude": -69
     },
     {
       "id": "America/Danmarkshavn",
       "country": "Greenland",
       "countryCode": "GL",
       "aliases": [],
-      "comment": "National Park (east coast)",
       "offsetMinutes": [
         0
-      ]
+      ],
+      "comment": "National Park (east coast)",
+      "latitude": 76.76666666666667,
+      "longitude": -18.666666666666668
     },
     {
       "id": "America/Dawson",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "MST - Yukon (west)",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "comment": "MST - Yukon (west)",
+      "latitude": 64.06666666666666,
+      "longitude": -139.41666666666666
     },
     {
       "id": "America/Dawson_Creek",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "MST - BC (Dawson Cr, Ft St John)",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "comment": "MST - BC (Dawson Cr, Ft St John)",
+      "latitude": 55.766666666666666,
+      "longitude": -120.23333333333333
     },
     {
       "id": "America/Denver",
@@ -963,15 +1158,16 @@
       "countryCode": "US",
       "aliases": [
         "America/Shiprock",
-        "MST7MDT",
         "Navajo",
         "US/Mountain"
       ],
-      "comment": "Mountain (most areas)",
       "offsetMinutes": [
         -420,
         -360
-      ]
+      ],
+      "comment": "Mountain (most areas)",
+      "latitude": 39.73916666666667,
+      "longitude": -104.98416666666667
     },
     {
       "id": "America/Detroit",
@@ -980,11 +1176,13 @@
       "aliases": [
         "US/Michigan"
       ],
-      "comment": "Eastern - MI (most areas)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - MI (most areas)",
+      "latitude": 42.331388888888895,
+      "longitude": -83.04583333333333
     },
     {
       "id": "America/Dominica",
@@ -993,7 +1191,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 15.3,
+      "longitude": -61.4
     },
     {
       "id": "America/Edmonton",
@@ -1003,21 +1203,25 @@
         "America/Yellowknife",
         "Canada/Mountain"
       ],
-      "comment": "CST - AB, BC(E), NT(E), SK(W)",
       "offsetMinutes": [
         -420,
         -360
-      ]
+      ],
+      "comment": "CST - AB, BC(E), NT(E), SK(W)",
+      "latitude": 53.55,
+      "longitude": -113.46666666666667
     },
     {
       "id": "America/Eirunepe",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Amazonas (west)",
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "comment": "Amazonas (west)",
+      "latitude": -6.666666666666667,
+      "longitude": -69.86666666666666
     },
     {
       "id": "America/El_Salvador",
@@ -1026,49 +1230,59 @@
       "aliases": [],
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "latitude": 13.7,
+      "longitude": -89.2
     },
     {
       "id": "America/Fort_Nelson",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "MST - BC (Ft Nelson)",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "comment": "MST - BC (Ft Nelson)",
+      "latitude": 58.8,
+      "longitude": -122.7
     },
     {
       "id": "America/Fortaleza",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Brazil (northeast: MA, PI, CE, RN, PB)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Brazil (northeast: MA, PI, CE, RN, PB)",
+      "latitude": -3.716666666666667,
+      "longitude": -38.5
     },
     {
       "id": "America/Glace_Bay",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "Atlantic - NS (Cape Breton)",
       "offsetMinutes": [
         -240,
         -180
-      ]
+      ],
+      "comment": "Atlantic - NS (Cape Breton)",
+      "latitude": 46.2,
+      "longitude": -59.95
     },
     {
       "id": "America/Goose_Bay",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "Atlantic - Labrador (most areas)",
       "offsetMinutes": [
         -240,
         -180
-      ]
+      ],
+      "comment": "Atlantic - Labrador (most areas)",
+      "latitude": 53.333333333333336,
+      "longitude": -60.416666666666664
     },
     {
       "id": "America/Grand_Turk",
@@ -1078,7 +1292,9 @@
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "latitude": 21.466666666666665,
+      "longitude": -71.13333333333334
     },
     {
       "id": "America/Grenada",
@@ -1087,7 +1303,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 12.05,
+      "longitude": -61.75
     },
     {
       "id": "America/Guadeloupe",
@@ -1096,7 +1314,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 16.233333333333334,
+      "longitude": -61.53333333333333
     },
     {
       "id": "America/Guatemala",
@@ -1105,17 +1325,21 @@
       "aliases": [],
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "latitude": 14.633333333333333,
+      "longitude": -90.51666666666667
     },
     {
       "id": "America/Guayaquil",
       "country": "Ecuador",
       "countryCode": "EC",
       "aliases": [],
-      "comment": "Ecuador (mainland)",
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "comment": "Ecuador (mainland)",
+      "latitude": -2.1666666666666665,
+      "longitude": -79.83333333333333
     },
     {
       "id": "America/Guyana",
@@ -1124,7 +1348,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 6.8,
+      "longitude": -58.166666666666664
     },
     {
       "id": "America/Halifax",
@@ -1133,11 +1359,13 @@
       "aliases": [
         "Canada/Atlantic"
       ],
-      "comment": "Atlantic - NS (most areas), PE",
       "offsetMinutes": [
         -240,
         -180
-      ]
+      ],
+      "comment": "Atlantic - NS (most areas), PE",
+      "latitude": 44.65,
+      "longitude": -63.6
     },
     {
       "id": "America/Havana",
@@ -1149,17 +1377,21 @@
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "latitude": 23.133333333333333,
+      "longitude": -82.36666666666666
     },
     {
       "id": "America/Hermosillo",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Sonora",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "comment": "Sonora",
+      "latitude": 29.066666666666666,
+      "longitude": -110.96666666666667
     },
     {
       "id": "America/Indiana/Indianapolis",
@@ -1170,11 +1402,13 @@
         "America/Indianapolis",
         "US/East-Indiana"
       ],
-      "comment": "Eastern - IN (most areas)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - IN (most areas)",
+      "latitude": 39.76833333333333,
+      "longitude": -86.15805555555556
     },
     {
       "id": "America/Indiana/Knox",
@@ -1184,88 +1418,104 @@
         "America/Knox_IN",
         "US/Indiana-Starke"
       ],
-      "comment": "Central - IN (Starke)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - IN (Starke)",
+      "latitude": 41.295833333333334,
+      "longitude": -86.625
     },
     {
       "id": "America/Indiana/Marengo",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Eastern - IN (Crawford)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - IN (Crawford)",
+      "latitude": 38.37555555555556,
+      "longitude": -86.34472222222222
     },
     {
       "id": "America/Indiana/Petersburg",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Eastern - IN (Pike)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - IN (Pike)",
+      "latitude": 38.49194444444444,
+      "longitude": -87.2786111111111
     },
     {
       "id": "America/Indiana/Tell_City",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Central - IN (Perry)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - IN (Perry)",
+      "latitude": 37.95305555555556,
+      "longitude": -86.76138888888889
     },
     {
       "id": "America/Indiana/Vevay",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Eastern - IN (Switzerland)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - IN (Switzerland)",
+      "latitude": 38.74777777777778,
+      "longitude": -85.06722222222221
     },
     {
       "id": "America/Indiana/Vincennes",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Eastern - IN (Da, Du, K, Mn)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - IN (Da, Du, K, Mn)",
+      "latitude": 38.67722222222222,
+      "longitude": -87.5286111111111
     },
     {
       "id": "America/Indiana/Winamac",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Eastern - IN (Pulaski)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - IN (Pulaski)",
+      "latitude": 41.05138888888889,
+      "longitude": -86.60305555555556
     },
     {
       "id": "America/Inuvik",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "Mountain - NT (west)",
       "offsetMinutes": [
         -420,
         -360
-      ]
+      ],
+      "comment": "CST - NT (west)",
+      "latitude": 68.34972222222221,
+      "longitude": -133.71666666666667
     },
     {
       "id": "America/Iqaluit",
@@ -1274,11 +1524,13 @@
       "aliases": [
         "America/Pangnirtung"
       ],
-      "comment": "Eastern - NU (most areas)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - NU (most areas)",
+      "latitude": 63.733333333333334,
+      "longitude": -68.46666666666667
     },
     {
       "id": "America/Jamaica",
@@ -1289,18 +1541,22 @@
       ],
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "latitude": 17.968055555555555,
+      "longitude": -76.79333333333334
     },
     {
       "id": "America/Juneau",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Alaska - Juneau area",
       "offsetMinutes": [
         -540,
         -480
-      ]
+      ],
+      "comment": "Alaska - Juneau area",
+      "latitude": 58.301944444444445,
+      "longitude": -134.41972222222222
     },
     {
       "id": "America/Kentucky/Louisville",
@@ -1309,22 +1565,26 @@
       "aliases": [
         "America/Louisville"
       ],
-      "comment": "Eastern - KY (Louisville area)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - KY (Louisville area)",
+      "latitude": 38.25416666666667,
+      "longitude": -85.75944444444444
     },
     {
       "id": "America/Kentucky/Monticello",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Eastern - KY (Wayne)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - KY (Wayne)",
+      "latitude": 36.82972222222222,
+      "longitude": -84.84916666666666
     },
     {
       "id": "America/Kralendijk",
@@ -1333,7 +1593,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 12.150833333333333,
+      "longitude": -68.27666666666667
     },
     {
       "id": "America/La_Paz",
@@ -1342,7 +1604,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": -16.5,
+      "longitude": -68.15
     },
     {
       "id": "America/Lima",
@@ -1351,21 +1615,24 @@
       "aliases": [],
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "latitude": -12.05,
+      "longitude": -77.05
     },
     {
       "id": "America/Los_Angeles",
       "country": "United States",
       "countryCode": "US",
       "aliases": [
-        "PST8PDT",
         "US/Pacific"
       ],
-      "comment": "Pacific",
       "offsetMinutes": [
         -480,
         -420
-      ]
+      ],
+      "comment": "Pacific",
+      "latitude": 34.05222222222222,
+      "longitude": -118.24277777777777
     },
     {
       "id": "America/Lower_Princes",
@@ -1374,17 +1641,21 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 18.05138888888889,
+      "longitude": -63.04722222222222
     },
     {
       "id": "America/Maceio",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Alagoas, Sergipe",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Alagoas, Sergipe",
+      "latitude": -9.666666666666666,
+      "longitude": -35.71666666666667
     },
     {
       "id": "America/Managua",
@@ -1393,7 +1664,9 @@
       "aliases": [],
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "latitude": 12.15,
+      "longitude": -86.28333333333333
     },
     {
       "id": "America/Manaus",
@@ -1402,10 +1675,12 @@
       "aliases": [
         "Brazil/West"
       ],
-      "comment": "Amazonas (east)",
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "comment": "Amazonas (east)",
+      "latitude": -3.1333333333333333,
+      "longitude": -60.016666666666666
     },
     {
       "id": "America/Marigot",
@@ -1414,7 +1689,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 18.066666666666666,
+      "longitude": -63.083333333333336
     },
     {
       "id": "America/Martinique",
@@ -1423,18 +1700,22 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 14.6,
+      "longitude": -61.083333333333336
     },
     {
       "id": "America/Matamoros",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Coahuila, Nuevo Leon, Tamaulipas (US border)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Coahuila, Nuevo Leon, Tamaulipas (US border)",
+      "latitude": 25.833333333333332,
+      "longitude": -97.5
     },
     {
       "id": "America/Mazatlan",
@@ -1443,42 +1724,50 @@
       "aliases": [
         "Mexico/BajaSur"
       ],
-      "comment": "Baja California Sur, Nayarit (most areas), Sinaloa",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "comment": "Baja California Sur, Nayarit (most areas), Sinaloa",
+      "latitude": 23.216666666666665,
+      "longitude": -106.41666666666667
     },
     {
       "id": "America/Menominee",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Central - MI (Wisconsin border)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - MI (Wisconsin border)",
+      "latitude": 45.10777777777778,
+      "longitude": -87.61416666666666
     },
     {
       "id": "America/Merida",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Campeche, Yucatan",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "Campeche, Yucatan",
+      "latitude": 20.966666666666665,
+      "longitude": -89.61666666666666
     },
     {
       "id": "America/Metlakatla",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Alaska - Annette Island",
       "offsetMinutes": [
         -540,
         -480
-      ]
+      ],
+      "comment": "Alaska - Annette Island",
+      "latitude": 55.12694444444445,
+      "longitude": -131.57638888888889
     },
     {
       "id": "America/Mexico_City",
@@ -1487,10 +1776,12 @@
       "aliases": [
         "Mexico/General"
       ],
-      "comment": "Central Mexico",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "Central Mexico",
+      "latitude": 19.4,
+      "longitude": -99.15
     },
     {
       "id": "America/Miquelon",
@@ -1500,28 +1791,34 @@
       "offsetMinutes": [
         -180,
         -120
-      ]
+      ],
+      "latitude": 47.05,
+      "longitude": -56.333333333333336
     },
     {
       "id": "America/Moncton",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "Atlantic - New Brunswick",
       "offsetMinutes": [
         -240,
         -180
-      ]
+      ],
+      "comment": "Atlantic - New Brunswick",
+      "latitude": 46.1,
+      "longitude": -64.78333333333333
     },
     {
       "id": "America/Monterrey",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas)",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas)",
+      "latitude": 25.666666666666668,
+      "longitude": -100.31666666666666
     },
     {
       "id": "America/Montevideo",
@@ -1530,7 +1827,9 @@
       "aliases": [],
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "latitude": -34.909166666666664,
+      "longitude": -56.212500000000006
     },
     {
       "id": "America/Montserrat",
@@ -1539,7 +1838,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 16.716666666666665,
+      "longitude": -62.21666666666667
     },
     {
       "id": "America/Nassau",
@@ -1549,32 +1850,37 @@
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "latitude": 25.083333333333332,
+      "longitude": -77.35
     },
     {
       "id": "America/New_York",
       "country": "United States",
       "countryCode": "US",
       "aliases": [
-        "EST5EDT",
         "US/Eastern"
       ],
-      "comment": "Eastern (most areas)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern (most areas)",
+      "latitude": 40.71416666666667,
+      "longitude": -74.00638888888889
     },
     {
       "id": "America/Nome",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Alaska (west)",
       "offsetMinutes": [
         -540,
         -480
-      ]
+      ],
+      "comment": "Alaska (west)",
+      "latitude": 64.50111111111111,
+      "longitude": -165.4063888888889
     },
     {
       "id": "America/Noronha",
@@ -1583,43 +1889,51 @@
       "aliases": [
         "Brazil/DeNoronha"
       ],
-      "comment": "Atlantic islands",
       "offsetMinutes": [
         -120
-      ]
+      ],
+      "comment": "Atlantic islands",
+      "latitude": -3.85,
+      "longitude": -32.416666666666664
     },
     {
       "id": "America/North_Dakota/Beulah",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Central - ND (Mercer)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - ND (Mercer)",
+      "latitude": 47.26416666666667,
+      "longitude": -101.77777777777777
     },
     {
       "id": "America/North_Dakota/Center",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Central - ND (Oliver)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - ND (Oliver)",
+      "latitude": 47.11638888888889,
+      "longitude": -101.29916666666666
     },
     {
       "id": "America/North_Dakota/New_Salem",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Central - ND (Morton rural)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - ND (Morton rural)",
+      "latitude": 46.845,
+      "longitude": -101.41083333333334
     },
     {
       "id": "America/Nuuk",
@@ -1628,22 +1942,26 @@
       "aliases": [
         "America/Godthab"
       ],
-      "comment": "most of Greenland",
       "offsetMinutes": [
         -120,
         -60
-      ]
+      ],
+      "comment": "most of Greenland",
+      "latitude": 64.18333333333334,
+      "longitude": -51.733333333333334
     },
     {
       "id": "America/Ojinaga",
       "country": "Mexico",
       "countryCode": "MX",
       "aliases": [],
-      "comment": "Chihuahua (US border - east)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Chihuahua (US border - east)",
+      "latitude": 29.566666666666666,
+      "longitude": -104.41666666666667
     },
     {
       "id": "America/Panama",
@@ -1655,7 +1973,9 @@
       ],
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "latitude": 8.966666666666667,
+      "longitude": -79.53333333333333
     },
     {
       "id": "America/Paramaribo",
@@ -1664,7 +1984,9 @@
       "aliases": [],
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "latitude": 5.833333333333333,
+      "longitude": -55.166666666666664
     },
     {
       "id": "America/Phoenix",
@@ -1674,10 +1996,12 @@
         "MST",
         "US/Arizona"
       ],
-      "comment": "MST - AZ (except Navajo)",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "comment": "MST - AZ (except Navajo)",
+      "latitude": 33.44833333333333,
+      "longitude": -112.07333333333332
     },
     {
       "id": "America/Port_of_Spain",
@@ -1686,7 +2010,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 10.65,
+      "longitude": -61.516666666666666
     },
     {
       "id": "America/Port-au-Prince",
@@ -1696,17 +2022,21 @@
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "latitude": 18.533333333333335,
+      "longitude": -72.33333333333333
     },
     {
       "id": "America/Porto_Velho",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Rondonia",
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "comment": "Rondonia",
+      "latitude": -8.766666666666667,
+      "longitude": -63.9
     },
     {
       "id": "America/Puerto_Rico",
@@ -1717,38 +2047,46 @@
       ],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 18.46833333333333,
+      "longitude": -66.1061111111111
     },
     {
       "id": "America/Punta_Arenas",
       "country": "Chile",
       "countryCode": "CL",
       "aliases": [],
-      "comment": "Magallanes Region",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Magallanes Region",
+      "latitude": -53.15,
+      "longitude": -70.91666666666667
     },
     {
       "id": "America/Rankin_Inlet",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "Central - NU (central)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - NU (central)",
+      "latitude": 62.81666666666667,
+      "longitude": -92.08305555555555
     },
     {
       "id": "America/Recife",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Pernambuco",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Pernambuco",
+      "latitude": -8.05,
+      "longitude": -34.9
     },
     {
       "id": "America/Regina",
@@ -1757,21 +2095,25 @@
       "aliases": [
         "Canada/Saskatchewan"
       ],
-      "comment": "CST - SK (most areas)",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "CST - SK (most areas)",
+      "latitude": 50.4,
+      "longitude": -104.65
     },
     {
       "id": "America/Resolute",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "Central - NU (Resolute)",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Central - NU (Resolute)",
+      "latitude": 74.69555555555556,
+      "longitude": -94.82916666666667
     },
     {
       "id": "America/Rio_Branco",
@@ -1781,20 +2123,24 @@
         "America/Porto_Acre",
         "Brazil/Acre"
       ],
-      "comment": "Acre",
       "offsetMinutes": [
         -300
-      ]
+      ],
+      "comment": "Acre",
+      "latitude": -9.966666666666667,
+      "longitude": -67.8
     },
     {
       "id": "America/Santarem",
       "country": "Brazil",
       "countryCode": "BR",
       "aliases": [],
-      "comment": "Para (west)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Para (west)",
+      "latitude": -2.4333333333333336,
+      "longitude": -54.86666666666667
     },
     {
       "id": "America/Santiago",
@@ -1803,11 +2149,13 @@
       "aliases": [
         "Chile/Continental"
       ],
-      "comment": "most of Chile",
       "offsetMinutes": [
         -240,
         -180
-      ]
+      ],
+      "comment": "most of Chile",
+      "latitude": -33.45,
+      "longitude": -70.66666666666667
     },
     {
       "id": "America/Santo_Domingo",
@@ -1816,7 +2164,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 18.466666666666665,
+      "longitude": -69.9
     },
     {
       "id": "America/Sao_Paulo",
@@ -1825,32 +2175,38 @@
       "aliases": [
         "Brazil/East"
       ],
-      "comment": "Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)",
+      "latitude": -23.533333333333335,
+      "longitude": -46.61666666666667
     },
     {
       "id": "America/Scoresbysund",
       "country": "Greenland",
       "countryCode": "GL",
       "aliases": [],
-      "comment": "Scoresbysund/Ittoqqortoormiit",
       "offsetMinutes": [
         -120,
         -60
-      ]
+      ],
+      "comment": "Scoresbysund/Ittoqqortoormiit",
+      "latitude": 70.48333333333333,
+      "longitude": -21.966666666666665
     },
     {
       "id": "America/Sitka",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Alaska - Sitka area",
       "offsetMinutes": [
         -540,
         -480
-      ]
+      ],
+      "comment": "Alaska - Sitka area",
+      "latitude": 57.17638888888889,
+      "longitude": -135.30194444444444
     },
     {
       "id": "America/St_Barthelemy",
@@ -1859,7 +2215,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 17.883333333333333,
+      "longitude": -62.85
     },
     {
       "id": "America/St_Johns",
@@ -1868,11 +2226,13 @@
       "aliases": [
         "Canada/Newfoundland"
       ],
-      "comment": "Newfoundland, Labrador (SE)",
       "offsetMinutes": [
         -210,
         -150
-      ]
+      ],
+      "comment": "Newfoundland, Labrador (SE)",
+      "latitude": 47.56666666666667,
+      "longitude": -52.71666666666667
     },
     {
       "id": "America/St_Kitts",
@@ -1881,7 +2241,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 17.3,
+      "longitude": -62.71666666666667
     },
     {
       "id": "America/St_Lucia",
@@ -1890,7 +2252,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 14.016666666666667,
+      "longitude": -61
     },
     {
       "id": "America/St_Thomas",
@@ -1899,7 +2263,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 18.35,
+      "longitude": -64.93333333333334
     },
     {
       "id": "America/St_Vincent",
@@ -1908,17 +2274,21 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 13.15,
+      "longitude": -61.233333333333334
     },
     {
       "id": "America/Swift_Current",
       "country": "Canada",
       "countryCode": "CA",
       "aliases": [],
-      "comment": "CST - SK (midwest)",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "CST - SK (midwest)",
+      "latitude": 50.28333333333333,
+      "longitude": -107.83333333333333
     },
     {
       "id": "America/Tegucigalpa",
@@ -1927,18 +2297,22 @@
       "aliases": [],
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "latitude": 14.1,
+      "longitude": -87.21666666666667
     },
     {
       "id": "America/Thule",
       "country": "Greenland",
       "countryCode": "GL",
       "aliases": [],
-      "comment": "Thule/Pituffik",
       "offsetMinutes": [
         -240,
         -180
-      ]
+      ],
+      "comment": "Thule/Pituffik",
+      "latitude": 76.56666666666666,
+      "longitude": -68.78333333333333
     },
     {
       "id": "America/Tijuana",
@@ -1949,11 +2323,13 @@
         "America/Santa_Isabel",
         "Mexico/BajaNorte"
       ],
-      "comment": "Baja California",
       "offsetMinutes": [
         -480,
         -420
-      ]
+      ],
+      "comment": "Baja California",
+      "latitude": 32.53333333333333,
+      "longitude": -117.01666666666667
     },
     {
       "id": "America/Toronto",
@@ -1965,11 +2341,13 @@
         "America/Thunder_Bay",
         "Canada/Eastern"
       ],
-      "comment": "Eastern - ON & QC (most areas)",
       "offsetMinutes": [
         -300,
         -240
-      ]
+      ],
+      "comment": "Eastern - ON & QC (most areas)",
+      "latitude": 43.65,
+      "longitude": -79.38333333333334
     },
     {
       "id": "America/Tortola",
@@ -1978,7 +2356,9 @@
       "aliases": [],
       "offsetMinutes": [
         -240
-      ]
+      ],
+      "latitude": 18.45,
+      "longitude": -64.61666666666666
     },
     {
       "id": "America/Vancouver",
@@ -1987,11 +2367,13 @@
       "aliases": [
         "Canada/Pacific"
       ],
-      "comment": "MST - BC (most areas)",
       "offsetMinutes": [
         -480,
         -420
-      ]
+      ],
+      "comment": "MST - BC (most areas)",
+      "latitude": 49.266666666666666,
+      "longitude": -123.11666666666666
     },
     {
       "id": "America/Whitehorse",
@@ -2000,10 +2382,12 @@
       "aliases": [
         "Canada/Yukon"
       ],
-      "comment": "MST - Yukon (east)",
       "offsetMinutes": [
         -420
-      ]
+      ],
+      "comment": "MST - Yukon (east)",
+      "latitude": 60.71666666666667,
+      "longitude": -135.05
     },
     {
       "id": "America/Winnipeg",
@@ -2013,135 +2397,161 @@
         "America/Rainy_River",
         "Canada/Central"
       ],
-      "comment": "Central - ON (west), Manitoba",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "EST - Manitoba, ON (northwest)",
+      "latitude": 49.88333333333333,
+      "longitude": -97.15
     },
     {
       "id": "America/Yakutat",
       "country": "United States",
       "countryCode": "US",
       "aliases": [],
-      "comment": "Alaska - Yakutat",
       "offsetMinutes": [
         -540,
         -480
-      ]
+      ],
+      "comment": "Alaska - Yakutat",
+      "latitude": 59.54694444444444,
+      "longitude": -139.72722222222222
     },
     {
       "id": "Antarctica/Casey",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Casey",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "comment": "Casey",
+      "latitude": -66.28333333333333,
+      "longitude": 110.51666666666667
     },
     {
       "id": "Antarctica/Davis",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Davis",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "Davis",
+      "latitude": -68.58333333333333,
+      "longitude": 77.96666666666667
     },
     {
       "id": "Antarctica/DumontDUrville",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Dumont-d'Urville",
       "offsetMinutes": [
         600
-      ]
+      ],
+      "latitude": -66.66666666666667,
+      "longitude": 140.01666666666668,
+      "comment": "Dumont-d'Urville"
     },
     {
       "id": "Antarctica/Macquarie",
       "country": "Australia",
       "countryCode": "AU",
       "aliases": [],
-      "comment": "Macquarie Island",
       "offsetMinutes": [
         600,
         660
-      ]
+      ],
+      "comment": "Macquarie Island",
+      "latitude": -54.5,
+      "longitude": 158.95
     },
     {
       "id": "Antarctica/Mawson",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Mawson",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Mawson",
+      "latitude": -67.6,
+      "longitude": 62.88333333333333
     },
     {
       "id": "Antarctica/McMurdo",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "New Zealand time - McMurdo, South Pole",
       "offsetMinutes": [
         720,
         780
-      ]
+      ],
+      "latitude": -77.83333333333333,
+      "longitude": 166.6,
+      "comment": "New Zealand time - McMurdo, South Pole"
     },
     {
       "id": "Antarctica/Palmer",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Palmer",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Palmer",
+      "latitude": -64.8,
+      "longitude": -64.1
     },
     {
       "id": "Antarctica/Rothera",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Rothera",
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "comment": "Rothera",
+      "latitude": -67.56666666666666,
+      "longitude": -68.13333333333334
     },
     {
       "id": "Antarctica/Syowa",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Syowa",
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": -69.00611111111111,
+      "longitude": 39.59,
+      "comment": "Syowa"
     },
     {
       "id": "Antarctica/Troll",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Troll",
       "offsetMinutes": [
         0,
         120
-      ]
+      ],
+      "comment": "Troll",
+      "latitude": -72.01138888888889,
+      "longitude": 2.5349999999999997
     },
     {
       "id": "Antarctica/Vostok",
       "country": "Antarctica",
       "countryCode": "AQ",
       "aliases": [],
-      "comment": "Vostok",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Vostok",
+      "latitude": -78.4,
+      "longitude": 106.9
     },
     {
       "id": "Arctic/Longyearbyen",
@@ -2151,7 +2561,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 78,
+      "longitude": 16
     },
     {
       "id": "Asia/Aden",
@@ -2160,17 +2572,21 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 12.75,
+      "longitude": 45.2
     },
     {
       "id": "Asia/Almaty",
       "country": "Kazakhstan",
       "countryCode": "KZ",
       "aliases": [],
-      "comment": "most of Kazakhstan",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "most of Kazakhstan",
+      "latitude": 43.25,
+      "longitude": 76.95
     },
     {
       "id": "Asia/Amman",
@@ -2179,37 +2595,45 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 31.95,
+      "longitude": 35.93333333333333
     },
     {
       "id": "Asia/Anadyr",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+09 - Bering Sea",
       "offsetMinutes": [
         720
-      ]
+      ],
+      "comment": "MSK+09 - Bering Sea",
+      "latitude": 64.75,
+      "longitude": 177.48333333333332
     },
     {
       "id": "Asia/Aqtau",
       "country": "Kazakhstan",
       "countryCode": "KZ",
       "aliases": [],
-      "comment": "Mangghystau/Mankistau",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Mangghystau/Mankistau",
+      "latitude": 44.516666666666666,
+      "longitude": 50.266666666666666
     },
     {
       "id": "Asia/Aqtobe",
       "country": "Kazakhstan",
       "countryCode": "KZ",
       "aliases": [],
-      "comment": "Aqtobe/Aktobe",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Aqtobe/Aktobe",
+      "latitude": 50.28333333333333,
+      "longitude": 57.166666666666664
     },
     {
       "id": "Asia/Ashgabat",
@@ -2220,17 +2644,21 @@
       ],
       "offsetMinutes": [
         300
-      ]
+      ],
+      "latitude": 37.95,
+      "longitude": 58.38333333333333
     },
     {
       "id": "Asia/Atyrau",
       "country": "Kazakhstan",
       "countryCode": "KZ",
       "aliases": [],
-      "comment": "Atyrau/Atirau/Gur'yev",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Atyrau/Atirau/Gur'yev",
+      "latitude": 47.11666666666667,
+      "longitude": 51.93333333333333
     },
     {
       "id": "Asia/Baghdad",
@@ -2239,7 +2667,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 33.35,
+      "longitude": 44.416666666666664
     },
     {
       "id": "Asia/Bahrain",
@@ -2248,7 +2678,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 26.383333333333333,
+      "longitude": 50.583333333333336
     },
     {
       "id": "Asia/Baku",
@@ -2257,7 +2689,9 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": 40.38333333333333,
+      "longitude": 49.85
     },
     {
       "id": "Asia/Bangkok",
@@ -2266,17 +2700,21 @@
       "aliases": [],
       "offsetMinutes": [
         420
-      ]
+      ],
+      "latitude": 13.75,
+      "longitude": 100.51666666666667
     },
     {
       "id": "Asia/Barnaul",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+04 - Altai",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "MSK+04 - Altai",
+      "latitude": 53.36666666666667,
+      "longitude": 83.75
     },
     {
       "id": "Asia/Beirut",
@@ -2286,7 +2724,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 33.88333333333333,
+      "longitude": 35.5
     },
     {
       "id": "Asia/Bishkek",
@@ -2295,7 +2735,9 @@
       "aliases": [],
       "offsetMinutes": [
         360
-      ]
+      ],
+      "latitude": 42.9,
+      "longitude": 74.6
     },
     {
       "id": "Asia/Brunei",
@@ -2304,17 +2746,21 @@
       "aliases": [],
       "offsetMinutes": [
         480
-      ]
+      ],
+      "latitude": 4.933333333333334,
+      "longitude": 114.91666666666667
     },
     {
       "id": "Asia/Chita",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+06 - Zabaykalsky",
       "offsetMinutes": [
         540
-      ]
+      ],
+      "comment": "MSK+06 - Zabaykalsky",
+      "latitude": 52.05,
+      "longitude": 113.46666666666667
     },
     {
       "id": "Asia/Colombo",
@@ -2323,7 +2769,9 @@
       "aliases": [],
       "offsetMinutes": [
         330
-      ]
+      ],
+      "latitude": 6.933333333333334,
+      "longitude": 79.85
     },
     {
       "id": "Asia/Damascus",
@@ -2332,7 +2780,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 33.5,
+      "longitude": 36.3
     },
     {
       "id": "Asia/Dhaka",
@@ -2343,7 +2793,9 @@
       ],
       "offsetMinutes": [
         360
-      ]
+      ],
+      "latitude": 23.716666666666665,
+      "longitude": 90.41666666666667
     },
     {
       "id": "Asia/Dili",
@@ -2352,7 +2804,9 @@
       "aliases": [],
       "offsetMinutes": [
         540
-      ]
+      ],
+      "latitude": -8.55,
+      "longitude": 125.58333333333333
     },
     {
       "id": "Asia/Dubai",
@@ -2361,7 +2815,9 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": 25.3,
+      "longitude": 55.3
     },
     {
       "id": "Asia/Dushanbe",
@@ -2370,40 +2826,48 @@
       "aliases": [],
       "offsetMinutes": [
         300
-      ]
+      ],
+      "latitude": 38.583333333333336,
+      "longitude": 68.8
     },
     {
       "id": "Asia/Famagusta",
       "country": "Cyprus",
       "countryCode": "CY",
       "aliases": [],
-      "comment": "Northern Cyprus",
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "comment": "Northern Cyprus",
+      "latitude": 35.11666666666667,
+      "longitude": 33.95
     },
     {
       "id": "Asia/Gaza",
       "country": "Palestine",
       "countryCode": "PS",
       "aliases": [],
-      "comment": "Gaza Strip",
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "comment": "Gaza Strip",
+      "latitude": 31.5,
+      "longitude": 34.46666666666667
     },
     {
       "id": "Asia/Hebron",
       "country": "Palestine",
       "countryCode": "PS",
       "aliases": [],
-      "comment": "West Bank",
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "comment": "West Bank",
+      "latitude": 31.533333333333335,
+      "longitude": 35.095
     },
     {
       "id": "Asia/Ho_Chi_Minh",
@@ -2414,7 +2878,9 @@
       ],
       "offsetMinutes": [
         420
-      ]
+      ],
+      "latitude": 10.75,
+      "longitude": 106.66666666666667
     },
     {
       "id": "Asia/Hong_Kong",
@@ -2425,47 +2891,57 @@
       ],
       "offsetMinutes": [
         480
-      ]
+      ],
+      "latitude": 22.283333333333335,
+      "longitude": 114.15
     },
     {
       "id": "Asia/Hovd",
       "country": "Mongolia",
       "countryCode": "MN",
       "aliases": [],
-      "comment": "Bayan-Olgii, Hovd, Uvs",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "Bayan-Olgii, Hovd, Uvs",
+      "latitude": 48.016666666666666,
+      "longitude": 91.65
     },
     {
       "id": "Asia/Irkutsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+05 - Irkutsk, Buryatia",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "comment": "MSK+05 - Irkutsk, Buryatia",
+      "latitude": 52.266666666666666,
+      "longitude": 104.33333333333333
     },
     {
       "id": "Asia/Jakarta",
       "country": "Indonesia",
       "countryCode": "ID",
       "aliases": [],
-      "comment": "Java, Sumatra",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "Java, Sumatra",
+      "latitude": -6.166666666666667,
+      "longitude": 106.8
     },
     {
       "id": "Asia/Jayapura",
       "country": "Indonesia",
       "countryCode": "ID",
       "aliases": [],
-      "comment": "New Guinea (West Papua / Irian Jaya), Malukus/Moluccas",
       "offsetMinutes": [
         540
-      ]
+      ],
+      "comment": "New Guinea (West Papua / Irian Jaya), Malukus/Moluccas",
+      "latitude": -2.533333333333333,
+      "longitude": 140.7
     },
     {
       "id": "Asia/Jerusalem",
@@ -2478,7 +2954,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 31.780555555555555,
+      "longitude": 35.223888888888894
     },
     {
       "id": "Asia/Kabul",
@@ -2487,17 +2965,21 @@
       "aliases": [],
       "offsetMinutes": [
         270
-      ]
+      ],
+      "latitude": 34.516666666666666,
+      "longitude": 69.2
     },
     {
       "id": "Asia/Kamchatka",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+09 - Kamchatka",
       "offsetMinutes": [
         720
-      ]
+      ],
+      "comment": "MSK+09 - Kamchatka",
+      "latitude": 53.016666666666666,
+      "longitude": 158.65
     },
     {
       "id": "Asia/Karachi",
@@ -2506,7 +2988,9 @@
       "aliases": [],
       "offsetMinutes": [
         300
-      ]
+      ],
+      "latitude": 24.866666666666667,
+      "longitude": 67.05
     },
     {
       "id": "Asia/Kathmandu",
@@ -2517,17 +3001,21 @@
       ],
       "offsetMinutes": [
         345
-      ]
+      ],
+      "latitude": 27.716666666666665,
+      "longitude": 85.31666666666666
     },
     {
       "id": "Asia/Khandyga",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+06 - Tomponsky, Ust-Maysky",
       "offsetMinutes": [
         540
-      ]
+      ],
+      "comment": "MSK+06 - Tomponsky, Ust-Maysky",
+      "latitude": 62.656388888888884,
+      "longitude": 135.5538888888889
     },
     {
       "id": "Asia/Kolkata",
@@ -2538,37 +3026,45 @@
       ],
       "offsetMinutes": [
         330
-      ]
+      ],
+      "latitude": 22.533333333333335,
+      "longitude": 88.36666666666666
     },
     {
       "id": "Asia/Krasnoyarsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+04 - Krasnoyarsk area",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "MSK+04 - Krasnoyarsk area",
+      "latitude": 56.016666666666666,
+      "longitude": 92.83333333333333
     },
     {
       "id": "Asia/Kuala_Lumpur",
       "country": "Malaysia",
       "countryCode": "MY",
       "aliases": [],
-      "comment": "Malaysia (peninsula)",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "latitude": 3.1666666666666665,
+      "longitude": 101.7,
+      "comment": "Malaysia (peninsula)"
     },
     {
       "id": "Asia/Kuching",
       "country": "Malaysia",
       "countryCode": "MY",
       "aliases": [],
-      "comment": "Sabah, Sarawak",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "comment": "Sabah, Sarawak",
+      "latitude": 1.55,
+      "longitude": 110.33333333333333
     },
     {
       "id": "Asia/Kuwait",
@@ -2577,7 +3073,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 29.333333333333332,
+      "longitude": 47.983333333333334
     },
     {
       "id": "Asia/Macau",
@@ -2588,17 +3086,21 @@
       ],
       "offsetMinutes": [
         480
-      ]
+      ],
+      "latitude": 22.197222222222223,
+      "longitude": 113.54166666666667
     },
     {
       "id": "Asia/Magadan",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+08 - Magadan",
       "offsetMinutes": [
         660
-      ]
+      ],
+      "comment": "MSK+08 - Magadan",
+      "latitude": 59.56666666666667,
+      "longitude": 150.8
     },
     {
       "id": "Asia/Makassar",
@@ -2607,10 +3109,12 @@
       "aliases": [
         "Asia/Ujung_Pandang"
       ],
-      "comment": "Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "comment": "Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)",
+      "latitude": -5.116666666666666,
+      "longitude": 119.4
     },
     {
       "id": "Asia/Manila",
@@ -2619,7 +3123,9 @@
       "aliases": [],
       "offsetMinutes": [
         480
-      ]
+      ],
+      "latitude": 14.586666666666668,
+      "longitude": 120.96777777777778
     },
     {
       "id": "Asia/Muscat",
@@ -2628,7 +3134,9 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": 23.6,
+      "longitude": 58.583333333333336
     },
     {
       "id": "Asia/Nicosia",
@@ -2637,51 +3145,61 @@
       "aliases": [
         "Europe/Nicosia"
       ],
-      "comment": "most of Cyprus",
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "comment": "most of Cyprus",
+      "latitude": 35.166666666666664,
+      "longitude": 33.36666666666667
     },
     {
       "id": "Asia/Novokuznetsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+04 - Kemerovo",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "MSK+04 - Kemerovo",
+      "latitude": 53.75,
+      "longitude": 87.11666666666666
     },
     {
       "id": "Asia/Novosibirsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+04 - Novosibirsk",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "MSK+04 - Novosibirsk",
+      "latitude": 55.03333333333333,
+      "longitude": 82.91666666666667
     },
     {
       "id": "Asia/Omsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+03 - Omsk",
       "offsetMinutes": [
         360
-      ]
+      ],
+      "comment": "MSK+03 - Omsk",
+      "latitude": 55,
+      "longitude": 73.4
     },
     {
       "id": "Asia/Oral",
       "country": "Kazakhstan",
       "countryCode": "KZ",
       "aliases": [],
-      "comment": "West Kazakhstan",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "West Kazakhstan",
+      "latitude": 51.21666666666667,
+      "longitude": 51.35
     },
     {
       "id": "Asia/Phnom_Penh",
@@ -2690,17 +3208,21 @@
       "aliases": [],
       "offsetMinutes": [
         420
-      ]
+      ],
+      "latitude": 11.55,
+      "longitude": 104.91666666666667
     },
     {
       "id": "Asia/Pontianak",
       "country": "Indonesia",
       "countryCode": "ID",
       "aliases": [],
-      "comment": "Borneo (west, central)",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "Borneo (west, central)",
+      "latitude": -0.03333333333333333,
+      "longitude": 109.33333333333333
     },
     {
       "id": "Asia/Pyongyang",
@@ -2709,7 +3231,9 @@
       "aliases": [],
       "offsetMinutes": [
         540
-      ]
+      ],
+      "latitude": 39.016666666666666,
+      "longitude": 125.75
     },
     {
       "id": "Asia/Qatar",
@@ -2718,27 +3242,33 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 25.283333333333335,
+      "longitude": 51.53333333333333
     },
     {
       "id": "Asia/Qostanay",
       "country": "Kazakhstan",
       "countryCode": "KZ",
       "aliases": [],
-      "comment": "Qostanay/Kostanay/Kustanay",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Qostanay/Kostanay/Kustanay",
+      "latitude": 53.2,
+      "longitude": 63.61666666666667
     },
     {
       "id": "Asia/Qyzylorda",
       "country": "Kazakhstan",
       "countryCode": "KZ",
       "aliases": [],
-      "comment": "Qyzylorda/Kyzylorda/Kzyl-Orda",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Qyzylorda/Kyzylorda/Kzyl-Orda",
+      "latitude": 44.8,
+      "longitude": 65.46666666666667
     },
     {
       "id": "Asia/Riyadh",
@@ -2747,27 +3277,33 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 24.633333333333333,
+      "longitude": 46.71666666666667
     },
     {
       "id": "Asia/Sakhalin",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+08 - Sakhalin Island",
       "offsetMinutes": [
         660
-      ]
+      ],
+      "comment": "MSK+08 - Sakhalin Island",
+      "latitude": 46.96666666666667,
+      "longitude": 142.7
     },
     {
       "id": "Asia/Samarkand",
       "country": "Uzbekistan",
       "countryCode": "UZ",
       "aliases": [],
-      "comment": "Uzbekistan (west)",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Uzbekistan (west)",
+      "latitude": 39.666666666666664,
+      "longitude": 66.8
     },
     {
       "id": "Asia/Seoul",
@@ -2778,7 +3314,9 @@
       ],
       "offsetMinutes": [
         540
-      ]
+      ],
+      "latitude": 37.55,
+      "longitude": 126.96666666666667
     },
     {
       "id": "Asia/Shanghai",
@@ -2790,10 +3328,12 @@
         "Asia/Harbin",
         "PRC"
       ],
-      "comment": "Beijing Time",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "comment": "Beijing Time",
+      "latitude": 31.233333333333334,
+      "longitude": 121.46666666666667
     },
     {
       "id": "Asia/Singapore",
@@ -2804,17 +3344,21 @@
       ],
       "offsetMinutes": [
         480
-      ]
+      ],
+      "latitude": 1.2833333333333332,
+      "longitude": 103.85
     },
     {
       "id": "Asia/Srednekolymsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+08 - Sakha (E), N Kuril Is",
       "offsetMinutes": [
         660
-      ]
+      ],
+      "comment": "MSK+08 - Sakha (E), N Kuril Is",
+      "latitude": 67.46666666666667,
+      "longitude": 153.71666666666667
     },
     {
       "id": "Asia/Taipei",
@@ -2825,17 +3369,21 @@
       ],
       "offsetMinutes": [
         480
-      ]
+      ],
+      "latitude": 25.05,
+      "longitude": 121.5
     },
     {
       "id": "Asia/Tashkent",
       "country": "Uzbekistan",
       "countryCode": "UZ",
       "aliases": [],
-      "comment": "Uzbekistan (east)",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "Uzbekistan (east)",
+      "latitude": 41.333333333333336,
+      "longitude": 69.3
     },
     {
       "id": "Asia/Tbilisi",
@@ -2844,7 +3392,9 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": 41.71666666666667,
+      "longitude": 44.81666666666667
     },
     {
       "id": "Asia/Tehran",
@@ -2855,7 +3405,9 @@
       ],
       "offsetMinutes": [
         210
-      ]
+      ],
+      "latitude": 35.666666666666664,
+      "longitude": 51.43333333333333
     },
     {
       "id": "Asia/Thimphu",
@@ -2866,7 +3418,9 @@
       ],
       "offsetMinutes": [
         360
-      ]
+      ],
+      "latitude": 27.466666666666665,
+      "longitude": 89.65
     },
     {
       "id": "Asia/Tokyo",
@@ -2877,17 +3431,21 @@
       ],
       "offsetMinutes": [
         540
-      ]
+      ],
+      "latitude": 35.654444444444444,
+      "longitude": 139.7447222222222
     },
     {
       "id": "Asia/Tomsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+04 - Tomsk",
       "offsetMinutes": [
         420
-      ]
+      ],
+      "comment": "MSK+04 - Tomsk",
+      "latitude": 56.5,
+      "longitude": 84.96666666666667
     },
     {
       "id": "Asia/Ulaanbaatar",
@@ -2897,10 +3455,12 @@
         "Asia/Choibalsan",
         "Asia/Ulan_Bator"
       ],
-      "comment": "most of Mongolia",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "comment": "most of Mongolia",
+      "latitude": 47.916666666666664,
+      "longitude": 106.88333333333334
     },
     {
       "id": "Asia/Urumqi",
@@ -2909,20 +3469,24 @@
       "aliases": [
         "Asia/Kashgar"
       ],
-      "comment": "Xinjiang Time",
       "offsetMinutes": [
         360
-      ]
+      ],
+      "comment": "Xinjiang Time",
+      "latitude": 43.8,
+      "longitude": 87.58333333333333
     },
     {
       "id": "Asia/Ust-Nera",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+07 - Oymyakonsky",
       "offsetMinutes": [
         600
-      ]
+      ],
+      "comment": "MSK+07 - Oymyakonsky",
+      "latitude": 64.56027777777777,
+      "longitude": 143.22666666666666
     },
     {
       "id": "Asia/Vientiane",
@@ -2931,27 +3495,33 @@
       "aliases": [],
       "offsetMinutes": [
         420
-      ]
+      ],
+      "latitude": 17.966666666666665,
+      "longitude": 102.6
     },
     {
       "id": "Asia/Vladivostok",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+07 - Amur River",
       "offsetMinutes": [
         600
-      ]
+      ],
+      "comment": "MSK+07 - Amur River",
+      "latitude": 43.166666666666664,
+      "longitude": 131.93333333333334
     },
     {
       "id": "Asia/Yakutsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+06 - Lena River",
       "offsetMinutes": [
         540
-      ]
+      ],
+      "comment": "MSK+06 - Lena River",
+      "latitude": 62,
+      "longitude": 129.66666666666666
     },
     {
       "id": "Asia/Yangon",
@@ -2962,17 +3532,21 @@
       ],
       "offsetMinutes": [
         390
-      ]
+      ],
+      "latitude": 16.783333333333335,
+      "longitude": 96.16666666666667
     },
     {
       "id": "Asia/Yekaterinburg",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+02 - Urals",
       "offsetMinutes": [
         300
-      ]
+      ],
+      "comment": "MSK+02 - Urals",
+      "latitude": 56.85,
+      "longitude": 60.6
     },
     {
       "id": "Asia/Yerevan",
@@ -2981,18 +3555,22 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": 40.18333333333333,
+      "longitude": 44.5
     },
     {
       "id": "Atlantic/Azores",
       "country": "Portugal",
       "countryCode": "PT",
       "aliases": [],
-      "comment": "Azores",
       "offsetMinutes": [
         -60,
         0
-      ]
+      ],
+      "comment": "Azores",
+      "latitude": 37.733333333333334,
+      "longitude": -25.666666666666668
     },
     {
       "id": "Atlantic/Bermuda",
@@ -3002,18 +3580,22 @@
       "offsetMinutes": [
         -240,
         -180
-      ]
+      ],
+      "latitude": 32.28333333333333,
+      "longitude": -64.76666666666667
     },
     {
       "id": "Atlantic/Canary",
       "country": "Spain",
       "countryCode": "ES",
       "aliases": [],
-      "comment": "Canary Islands",
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "comment": "Canary Islands",
+      "latitude": 28.1,
+      "longitude": -15.4
     },
     {
       "id": "Atlantic/Cape_Verde",
@@ -3022,7 +3604,9 @@
       "aliases": [],
       "offsetMinutes": [
         -60
-      ]
+      ],
+      "latitude": 14.916666666666666,
+      "longitude": -23.516666666666666
     },
     {
       "id": "Atlantic/Faroe",
@@ -3034,18 +3618,22 @@
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "latitude": 62.016666666666666,
+      "longitude": -6.766666666666667
     },
     {
       "id": "Atlantic/Madeira",
       "country": "Portugal",
       "countryCode": "PT",
       "aliases": [],
-      "comment": "Madeira Islands",
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "comment": "Madeira Islands",
+      "latitude": 32.63333333333333,
+      "longitude": -16.9
     },
     {
       "id": "Atlantic/Reykjavik",
@@ -3054,7 +3642,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": 64.15,
+      "longitude": -21.85
     },
     {
       "id": "Atlantic/South_Georgia",
@@ -3063,7 +3653,9 @@
       "aliases": [],
       "offsetMinutes": [
         -120
-      ]
+      ],
+      "latitude": -54.266666666666666,
+      "longitude": -36.53333333333333
     },
     {
       "id": "Atlantic/St_Helena",
@@ -3072,7 +3664,9 @@
       "aliases": [],
       "offsetMinutes": [
         0
-      ]
+      ],
+      "latitude": -15.916666666666666,
+      "longitude": -5.7
     },
     {
       "id": "Atlantic/Stanley",
@@ -3081,7 +3675,9 @@
       "aliases": [],
       "offsetMinutes": [
         -180
-      ]
+      ],
+      "latitude": -51.7,
+      "longitude": -57.85
     },
     {
       "id": "Australia/Adelaide",
@@ -3090,11 +3686,13 @@
       "aliases": [
         "Australia/South"
       ],
-      "comment": "South Australia",
       "offsetMinutes": [
         570,
         630
-      ]
+      ],
+      "comment": "South Australia",
+      "latitude": -34.916666666666664,
+      "longitude": 138.58333333333334
     },
     {
       "id": "Australia/Brisbane",
@@ -3103,10 +3701,12 @@
       "aliases": [
         "Australia/Queensland"
       ],
-      "comment": "Queensland (most areas)",
       "offsetMinutes": [
         600
-      ]
+      ],
+      "comment": "Queensland (most areas)",
+      "latitude": -27.466666666666665,
+      "longitude": 153.03333333333333
     },
     {
       "id": "Australia/Broken_Hill",
@@ -3115,11 +3715,13 @@
       "aliases": [
         "Australia/Yancowinna"
       ],
-      "comment": "New South Wales (Yancowinna)",
       "offsetMinutes": [
         570,
         630
-      ]
+      ],
+      "comment": "New South Wales (Yancowinna)",
+      "latitude": -31.95,
+      "longitude": 141.45
     },
     {
       "id": "Australia/Darwin",
@@ -3128,20 +3730,24 @@
       "aliases": [
         "Australia/North"
       ],
-      "comment": "Northern Territory",
       "offsetMinutes": [
         570
-      ]
+      ],
+      "comment": "Northern Territory",
+      "latitude": -12.466666666666667,
+      "longitude": 130.83333333333334
     },
     {
       "id": "Australia/Eucla",
       "country": "Australia",
       "countryCode": "AU",
       "aliases": [],
-      "comment": "Western Australia (Eucla)",
       "offsetMinutes": [
         525
-      ]
+      ],
+      "comment": "Western Australia (Eucla)",
+      "latitude": -31.716666666666665,
+      "longitude": 128.86666666666667
     },
     {
       "id": "Australia/Hobart",
@@ -3151,21 +3757,25 @@
         "Australia/Currie",
         "Australia/Tasmania"
       ],
-      "comment": "Tasmania",
       "offsetMinutes": [
         600,
         660
-      ]
+      ],
+      "comment": "Tasmania",
+      "latitude": -42.88333333333333,
+      "longitude": 147.31666666666666
     },
     {
       "id": "Australia/Lindeman",
       "country": "Australia",
       "countryCode": "AU",
       "aliases": [],
-      "comment": "Queensland (Whitsunday Islands)",
       "offsetMinutes": [
         600
-      ]
+      ],
+      "comment": "Queensland (Whitsunday Islands)",
+      "latitude": -20.266666666666666,
+      "longitude": 149
     },
     {
       "id": "Australia/Lord_Howe",
@@ -3174,11 +3784,13 @@
       "aliases": [
         "Australia/LHI"
       ],
-      "comment": "Lord Howe Island",
       "offsetMinutes": [
         630,
         660
-      ]
+      ],
+      "comment": "Lord Howe Island",
+      "latitude": -31.55,
+      "longitude": 159.08333333333334
     },
     {
       "id": "Australia/Melbourne",
@@ -3187,11 +3799,13 @@
       "aliases": [
         "Australia/Victoria"
       ],
-      "comment": "Victoria",
       "offsetMinutes": [
         600,
         660
-      ]
+      ],
+      "comment": "Victoria",
+      "latitude": -37.81666666666667,
+      "longitude": 144.96666666666667
     },
     {
       "id": "Australia/Perth",
@@ -3200,10 +3814,12 @@
       "aliases": [
         "Australia/West"
       ],
-      "comment": "Western Australia (most areas)",
       "offsetMinutes": [
         480
-      ]
+      ],
+      "comment": "Western Australia (most areas)",
+      "latitude": -31.95,
+      "longitude": 115.85
     },
     {
       "id": "Australia/Sydney",
@@ -3214,11 +3830,13 @@
         "Australia/Canberra",
         "Australia/NSW"
       ],
-      "comment": "New South Wales (most areas)",
       "offsetMinutes": [
         600,
         660
-      ]
+      ],
+      "comment": "New South Wales (most areas)",
+      "latitude": -33.86666666666667,
+      "longitude": 151.21666666666667
     },
     {
       "id": "Europe/Amsterdam",
@@ -3228,7 +3846,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 52.36666666666667,
+      "longitude": 4.9
     },
     {
       "id": "Europe/Andorra",
@@ -3238,17 +3858,21 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 42.5,
+      "longitude": 1.5166666666666666
     },
     {
       "id": "Europe/Astrakhan",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+01 - Astrakhan",
       "offsetMinutes": [
         240
-      ]
+      ],
+      "comment": "MSK+01 - Astrakhan",
+      "latitude": 46.35,
+      "longitude": 48.05
     },
     {
       "id": "Europe/Athens",
@@ -3260,7 +3884,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 37.96666666666667,
+      "longitude": 23.716666666666665
     },
     {
       "id": "Europe/Belgrade",
@@ -3270,7 +3896,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 44.833333333333336,
+      "longitude": 20.5
     },
     {
       "id": "Europe/Berlin",
@@ -3279,11 +3907,13 @@
       "aliases": [
         "Atlantic/Jan_Mayen"
       ],
-      "comment": "most of Germany",
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "comment": "most of Germany",
+      "latitude": 52.5,
+      "longitude": 13.366666666666667
     },
     {
       "id": "Europe/Bratislava",
@@ -3293,7 +3923,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 48.15,
+      "longitude": 17.116666666666667
     },
     {
       "id": "Europe/Brussels",
@@ -3306,7 +3938,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 50.833333333333336,
+      "longitude": 4.333333333333333
     },
     {
       "id": "Europe/Bucharest",
@@ -3316,7 +3950,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 44.43333333333333,
+      "longitude": 26.1
     },
     {
       "id": "Europe/Budapest",
@@ -3326,18 +3962,22 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 47.5,
+      "longitude": 19.083333333333332
     },
     {
       "id": "Europe/Busingen",
       "country": "Germany",
       "countryCode": "DE",
       "aliases": [],
-      "comment": "Busingen",
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 47.7,
+      "longitude": 8.683333333333334,
+      "comment": "Busingen"
     },
     {
       "id": "Europe/Chisinau",
@@ -3349,7 +3989,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 47,
+      "longitude": 28.833333333333332
     },
     {
       "id": "Europe/Copenhagen",
@@ -3359,7 +4001,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 55.666666666666664,
+      "longitude": 12.583333333333334
     },
     {
       "id": "Europe/Dublin",
@@ -3371,7 +4015,9 @@
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "latitude": 53.333333333333336,
+      "longitude": -6.25
     },
     {
       "id": "Europe/Gibraltar",
@@ -3381,7 +4027,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 36.13333333333333,
+      "longitude": -5.35
     },
     {
       "id": "Europe/Guernsey",
@@ -3391,7 +4039,9 @@
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "latitude": 49.45472222222222,
+      "longitude": -2.536111111111111
     },
     {
       "id": "Europe/Helsinki",
@@ -3401,7 +4051,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 60.166666666666664,
+      "longitude": 24.966666666666665
     },
     {
       "id": "Europe/Isle_of_Man",
@@ -3411,7 +4063,9 @@
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "latitude": 54.15,
+      "longitude": -4.466666666666667
     },
     {
       "id": "Europe/Istanbul",
@@ -3423,7 +4077,9 @@
       ],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 41.016666666666666,
+      "longitude": 28.966666666666665
     },
     {
       "id": "Europe/Jersey",
@@ -3433,27 +4089,33 @@
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "latitude": 49.183611111111105,
+      "longitude": -2.106666666666667
     },
     {
       "id": "Europe/Kaliningrad",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK-01 - Kaliningrad",
       "offsetMinutes": [
         120
-      ]
+      ],
+      "comment": "MSK-01 - Kaliningrad",
+      "latitude": 54.71666666666667,
+      "longitude": 20.5
     },
     {
       "id": "Europe/Kirov",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+00 - Kirov",
       "offsetMinutes": [
         180
-      ]
+      ],
+      "comment": "MSK+00 - Kirov",
+      "latitude": 58.6,
+      "longitude": 49.65
     },
     {
       "id": "Europe/Kyiv",
@@ -3464,11 +4126,13 @@
         "Europe/Uzhgorod",
         "Europe/Zaporozhye"
       ],
-      "comment": "most of Ukraine",
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "comment": "most of Ukraine",
+      "latitude": 50.43333333333333,
+      "longitude": 30.516666666666666
     },
     {
       "id": "Europe/Lisbon",
@@ -3478,11 +4142,13 @@
         "Portugal",
         "WET"
       ],
-      "comment": "Portugal (mainland)",
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "comment": "Portugal (mainland)",
+      "latitude": 38.71666666666667,
+      "longitude": -9.133333333333333
     },
     {
       "id": "Europe/Ljubljana",
@@ -3492,7 +4158,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 46.05,
+      "longitude": 14.516666666666667
     },
     {
       "id": "Europe/London",
@@ -3506,7 +4174,9 @@
       "offsetMinutes": [
         0,
         60
-      ]
+      ],
+      "latitude": 51.50833333333333,
+      "longitude": -0.12527777777777777
     },
     {
       "id": "Europe/Luxembourg",
@@ -3516,18 +4186,22 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 49.6,
+      "longitude": 6.15
     },
     {
       "id": "Europe/Madrid",
       "country": "Spain",
       "countryCode": "ES",
       "aliases": [],
-      "comment": "Spain (mainland)",
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "comment": "Spain (mainland)",
+      "latitude": 40.4,
+      "longitude": -3.6833333333333336
     },
     {
       "id": "Europe/Malta",
@@ -3537,7 +4211,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 35.9,
+      "longitude": 14.516666666666667
     },
     {
       "id": "Europe/Mariehamn",
@@ -3547,7 +4223,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 60.1,
+      "longitude": 19.95
     },
     {
       "id": "Europe/Minsk",
@@ -3556,7 +4234,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": 53.9,
+      "longitude": 27.566666666666666
     },
     {
       "id": "Europe/Monaco",
@@ -3566,7 +4246,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 43.7,
+      "longitude": 7.383333333333334
     },
     {
       "id": "Europe/Moscow",
@@ -3575,10 +4257,12 @@
       "aliases": [
         "W-SU"
       ],
-      "comment": "MSK+00 - Moscow area",
       "offsetMinutes": [
         180
-      ]
+      ],
+      "comment": "MSK+00 - Moscow area",
+      "latitude": 55.755833333333335,
+      "longitude": 37.617777777777775
     },
     {
       "id": "Europe/Oslo",
@@ -3588,7 +4272,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 59.916666666666664,
+      "longitude": 10.75
     },
     {
       "id": "Europe/Paris",
@@ -3598,7 +4284,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 48.86666666666667,
+      "longitude": 2.3333333333333335
     },
     {
       "id": "Europe/Podgorica",
@@ -3608,7 +4296,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 42.43333333333333,
+      "longitude": 19.266666666666666
     },
     {
       "id": "Europe/Prague",
@@ -3618,7 +4308,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 50.083333333333336,
+      "longitude": 14.433333333333334
     },
     {
       "id": "Europe/Riga",
@@ -3628,7 +4320,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 56.95,
+      "longitude": 24.1
     },
     {
       "id": "Europe/Rome",
@@ -3638,17 +4332,21 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 41.9,
+      "longitude": 12.483333333333333
     },
     {
       "id": "Europe/Samara",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+01 - Samara, Udmurtia",
       "offsetMinutes": [
         240
-      ]
+      ],
+      "comment": "MSK+01 - Samara, Udmurtia",
+      "latitude": 53.2,
+      "longitude": 50.15
     },
     {
       "id": "Europe/San_Marino",
@@ -3658,7 +4356,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 43.916666666666664,
+      "longitude": 12.466666666666667
     },
     {
       "id": "Europe/Sarajevo",
@@ -3668,27 +4368,33 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 43.86666666666667,
+      "longitude": 18.416666666666668
     },
     {
       "id": "Europe/Saratov",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+01 - Saratov",
       "offsetMinutes": [
         240
-      ]
+      ],
+      "comment": "MSK+01 - Saratov",
+      "latitude": 51.56666666666667,
+      "longitude": 46.03333333333333
     },
     {
       "id": "Europe/Simferopol",
       "country": "Ukraine",
       "countryCode": "UA",
       "aliases": [],
-      "comment": "Crimea",
       "offsetMinutes": [
         180
-      ]
+      ],
+      "comment": "Crimea",
+      "latitude": 44.95,
+      "longitude": 34.1
     },
     {
       "id": "Europe/Skopje",
@@ -3698,7 +4404,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 41.983333333333334,
+      "longitude": 21.433333333333334
     },
     {
       "id": "Europe/Sofia",
@@ -3708,7 +4416,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 42.68333333333333,
+      "longitude": 23.316666666666666
     },
     {
       "id": "Europe/Stockholm",
@@ -3718,7 +4428,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 59.333333333333336,
+      "longitude": 18.05
     },
     {
       "id": "Europe/Tallinn",
@@ -3728,7 +4440,9 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 59.416666666666664,
+      "longitude": 24.75
     },
     {
       "id": "Europe/Tirane",
@@ -3738,17 +4452,21 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 41.333333333333336,
+      "longitude": 19.833333333333332
     },
     {
       "id": "Europe/Ulyanovsk",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+01 - Ulyanovsk",
       "offsetMinutes": [
         240
-      ]
+      ],
+      "comment": "MSK+01 - Ulyanovsk",
+      "latitude": 54.333333333333336,
+      "longitude": 48.4
     },
     {
       "id": "Europe/Vaduz",
@@ -3758,7 +4476,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 47.15,
+      "longitude": 9.516666666666667
     },
     {
       "id": "Europe/Vatican",
@@ -3768,7 +4488,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 41.90222222222222,
+      "longitude": 12.453055555555554
     },
     {
       "id": "Europe/Vienna",
@@ -3778,7 +4500,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 48.21666666666667,
+      "longitude": 16.333333333333332
     },
     {
       "id": "Europe/Vilnius",
@@ -3788,17 +4512,21 @@
       "offsetMinutes": [
         120,
         180
-      ]
+      ],
+      "latitude": 54.68333333333333,
+      "longitude": 25.316666666666666
     },
     {
       "id": "Europe/Volgograd",
       "country": "Russia",
       "countryCode": "RU",
       "aliases": [],
-      "comment": "MSK+00 - Volgograd",
       "offsetMinutes": [
         180
-      ]
+      ],
+      "comment": "MSK+00 - Volgograd",
+      "latitude": 48.733333333333334,
+      "longitude": 44.416666666666664
     },
     {
       "id": "Europe/Warsaw",
@@ -3810,7 +4538,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 52.25,
+      "longitude": 21
     },
     {
       "id": "Europe/Zagreb",
@@ -3820,7 +4550,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 45.8,
+      "longitude": 15.966666666666667
     },
     {
       "id": "Europe/Zurich",
@@ -3830,7 +4562,9 @@
       "offsetMinutes": [
         60,
         120
-      ]
+      ],
+      "latitude": 47.38333333333333,
+      "longitude": 8.533333333333333
     },
     {
       "id": "Indian/Antananarivo",
@@ -3839,7 +4573,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": -18.916666666666668,
+      "longitude": 47.516666666666666
     },
     {
       "id": "Indian/Chagos",
@@ -3848,7 +4584,9 @@
       "aliases": [],
       "offsetMinutes": [
         360
-      ]
+      ],
+      "latitude": -7.333333333333333,
+      "longitude": 72.41666666666667
     },
     {
       "id": "Indian/Christmas",
@@ -3857,7 +4595,9 @@
       "aliases": [],
       "offsetMinutes": [
         420
-      ]
+      ],
+      "latitude": -10.416666666666666,
+      "longitude": 105.71666666666667
     },
     {
       "id": "Indian/Cocos",
@@ -3866,7 +4606,9 @@
       "aliases": [],
       "offsetMinutes": [
         390
-      ]
+      ],
+      "latitude": -12.166666666666666,
+      "longitude": 96.91666666666667
     },
     {
       "id": "Indian/Comoro",
@@ -3875,7 +4617,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": -11.683333333333334,
+      "longitude": 43.266666666666666
     },
     {
       "id": "Indian/Kerguelen",
@@ -3884,7 +4628,9 @@
       "aliases": [],
       "offsetMinutes": [
         300
-      ]
+      ],
+      "latitude": -49.35277777777778,
+      "longitude": 70.2175
     },
     {
       "id": "Indian/Mahe",
@@ -3893,7 +4639,9 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": -4.666666666666667,
+      "longitude": 55.46666666666667
     },
     {
       "id": "Indian/Maldives",
@@ -3902,7 +4650,9 @@
       "aliases": [],
       "offsetMinutes": [
         300
-      ]
+      ],
+      "latitude": 4.166666666666667,
+      "longitude": 73.5
     },
     {
       "id": "Indian/Mauritius",
@@ -3911,7 +4661,9 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": -20.166666666666668,
+      "longitude": 57.5
     },
     {
       "id": "Indian/Mayotte",
@@ -3920,7 +4672,9 @@
       "aliases": [],
       "offsetMinutes": [
         180
-      ]
+      ],
+      "latitude": -12.783333333333333,
+      "longitude": 45.233333333333334
     },
     {
       "id": "Indian/Reunion",
@@ -3929,7 +4683,9 @@
       "aliases": [],
       "offsetMinutes": [
         240
-      ]
+      ],
+      "latitude": -20.866666666666667,
+      "longitude": 55.46666666666667
     },
     {
       "id": "Pacific/Apia",
@@ -3938,7 +4694,9 @@
       "aliases": [],
       "offsetMinutes": [
         780
-      ]
+      ],
+      "latitude": -13.833333333333334,
+      "longitude": -171.73333333333332
     },
     {
       "id": "Pacific/Auckland",
@@ -3948,21 +4706,25 @@
         "Antarctica/South_Pole",
         "NZ"
       ],
-      "comment": "most of New Zealand",
       "offsetMinutes": [
         720,
         780
-      ]
+      ],
+      "comment": "most of New Zealand",
+      "latitude": -36.86666666666667,
+      "longitude": 174.76666666666668
     },
     {
       "id": "Pacific/Bougainville",
       "country": "Papua New Guinea",
       "countryCode": "PG",
       "aliases": [],
-      "comment": "Bougainville",
       "offsetMinutes": [
         660
-      ]
+      ],
+      "comment": "Bougainville",
+      "latitude": -6.216666666666667,
+      "longitude": 155.56666666666666
     },
     {
       "id": "Pacific/Chatham",
@@ -3971,21 +4733,25 @@
       "aliases": [
         "NZ-CHAT"
       ],
-      "comment": "Chatham Islands",
       "offsetMinutes": [
         765,
         825
-      ]
+      ],
+      "comment": "Chatham Islands",
+      "latitude": -43.95,
+      "longitude": -176.55
     },
     {
       "id": "Pacific/Chuuk",
       "country": "Micronesia",
       "countryCode": "FM",
       "aliases": [],
-      "comment": "Chuuk/Truk, Yap",
       "offsetMinutes": [
         600
-      ]
+      ],
+      "latitude": 7.416666666666667,
+      "longitude": 151.78333333333333,
+      "comment": "Chuuk/Truk, Yap"
     },
     {
       "id": "Pacific/Easter",
@@ -3994,11 +4760,13 @@
       "aliases": [
         "Chile/EasterIsland"
       ],
-      "comment": "Easter Island",
       "offsetMinutes": [
         -360,
         -300
-      ]
+      ],
+      "comment": "Easter Island",
+      "latitude": -27.15,
+      "longitude": -109.43333333333334
     },
     {
       "id": "Pacific/Efate",
@@ -4007,7 +4775,9 @@
       "aliases": [],
       "offsetMinutes": [
         660
-      ]
+      ],
+      "latitude": -17.666666666666668,
+      "longitude": 168.41666666666666
     },
     {
       "id": "Pacific/Fakaofo",
@@ -4016,7 +4786,9 @@
       "aliases": [],
       "offsetMinutes": [
         780
-      ]
+      ],
+      "latitude": -9.366666666666667,
+      "longitude": -171.23333333333332
     },
     {
       "id": "Pacific/Fiji",
@@ -4025,7 +4797,9 @@
       "aliases": [],
       "offsetMinutes": [
         720
-      ]
+      ],
+      "latitude": -18.133333333333333,
+      "longitude": 178.41666666666666
     },
     {
       "id": "Pacific/Funafuti",
@@ -4034,27 +4808,33 @@
       "aliases": [],
       "offsetMinutes": [
         720
-      ]
+      ],
+      "latitude": -8.516666666666667,
+      "longitude": 179.21666666666667
     },
     {
       "id": "Pacific/Galapagos",
       "country": "Ecuador",
       "countryCode": "EC",
       "aliases": [],
-      "comment": "Galapagos Islands",
       "offsetMinutes": [
         -360
-      ]
+      ],
+      "comment": "Galapagos Islands",
+      "latitude": -0.9,
+      "longitude": -89.6
     },
     {
       "id": "Pacific/Gambier",
       "country": "French Polynesia",
       "countryCode": "PF",
       "aliases": [],
-      "comment": "Gambier Islands",
       "offsetMinutes": [
         -540
-      ]
+      ],
+      "comment": "Gambier Islands",
+      "latitude": -23.133333333333333,
+      "longitude": -134.95
     },
     {
       "id": "Pacific/Guadalcanal",
@@ -4065,7 +4845,9 @@
       ],
       "offsetMinutes": [
         660
-      ]
+      ],
+      "latitude": -9.533333333333333,
+      "longitude": 160.2
     },
     {
       "id": "Pacific/Guam",
@@ -4074,7 +4856,9 @@
       "aliases": [],
       "offsetMinutes": [
         600
-      ]
+      ],
+      "latitude": 13.466666666666667,
+      "longitude": 144.75
     },
     {
       "id": "Pacific/Honolulu",
@@ -4085,10 +4869,12 @@
         "Pacific/Johnston",
         "US/Hawaii"
       ],
-      "comment": "Hawaii",
       "offsetMinutes": [
         -600
-      ]
+      ],
+      "comment": "Hawaii",
+      "latitude": 21.306944444444444,
+      "longitude": -157.85833333333332
     },
     {
       "id": "Pacific/Kanton",
@@ -4097,30 +4883,36 @@
       "aliases": [
         "Pacific/Enderbury"
       ],
-      "comment": "Phoenix Islands",
       "offsetMinutes": [
         780
-      ]
+      ],
+      "comment": "Phoenix Islands",
+      "latitude": -2.783333333333333,
+      "longitude": -171.71666666666667
     },
     {
       "id": "Pacific/Kiritimati",
       "country": "Kiribati",
       "countryCode": "KI",
       "aliases": [],
-      "comment": "Line Islands",
       "offsetMinutes": [
         840
-      ]
+      ],
+      "comment": "Line Islands",
+      "latitude": 1.8666666666666667,
+      "longitude": -157.33333333333334
     },
     {
       "id": "Pacific/Kosrae",
       "country": "Micronesia",
       "countryCode": "FM",
       "aliases": [],
-      "comment": "Kosrae",
       "offsetMinutes": [
         660
-      ]
+      ],
+      "comment": "Kosrae",
+      "latitude": 5.316666666666666,
+      "longitude": 162.98333333333332
     },
     {
       "id": "Pacific/Kwajalein",
@@ -4129,40 +4921,48 @@
       "aliases": [
         "Kwajalein"
       ],
-      "comment": "Kwajalein",
       "offsetMinutes": [
         720
-      ]
+      ],
+      "comment": "Kwajalein",
+      "latitude": 9.083333333333334,
+      "longitude": 167.33333333333334
     },
     {
       "id": "Pacific/Majuro",
       "country": "Marshall Islands",
       "countryCode": "MH",
       "aliases": [],
-      "comment": "most of Marshall Islands",
       "offsetMinutes": [
         720
-      ]
+      ],
+      "latitude": 7.15,
+      "longitude": 171.2,
+      "comment": "most of Marshall Islands"
     },
     {
       "id": "Pacific/Marquesas",
       "country": "French Polynesia",
       "countryCode": "PF",
       "aliases": [],
-      "comment": "Marquesas Islands",
       "offsetMinutes": [
         -570
-      ]
+      ],
+      "comment": "Marquesas Islands",
+      "latitude": -9,
+      "longitude": -139.5
     },
     {
       "id": "Pacific/Midway",
       "country": "U.S. Outlying Islands",
       "countryCode": "UM",
       "aliases": [],
-      "comment": "Midway Islands",
       "offsetMinutes": [
         -660
-      ]
+      ],
+      "latitude": 28.216666666666665,
+      "longitude": -177.36666666666667,
+      "comment": "Midway Islands"
     },
     {
       "id": "Pacific/Nauru",
@@ -4171,7 +4971,9 @@
       "aliases": [],
       "offsetMinutes": [
         720
-      ]
+      ],
+      "latitude": -0.5166666666666667,
+      "longitude": 166.91666666666666
     },
     {
       "id": "Pacific/Niue",
@@ -4180,7 +4982,9 @@
       "aliases": [],
       "offsetMinutes": [
         -660
-      ]
+      ],
+      "latitude": -19.016666666666666,
+      "longitude": -169.91666666666666
     },
     {
       "id": "Pacific/Norfolk",
@@ -4190,7 +4994,9 @@
       "offsetMinutes": [
         660,
         720
-      ]
+      ],
+      "latitude": -29.05,
+      "longitude": 167.96666666666667
     },
     {
       "id": "Pacific/Noumea",
@@ -4199,7 +5005,9 @@
       "aliases": [],
       "offsetMinutes": [
         660
-      ]
+      ],
+      "latitude": -22.266666666666666,
+      "longitude": 166.45
     },
     {
       "id": "Pacific/Pago_Pago",
@@ -4211,7 +5019,9 @@
       ],
       "offsetMinutes": [
         -660
-      ]
+      ],
+      "latitude": -14.266666666666667,
+      "longitude": -170.7
     },
     {
       "id": "Pacific/Palau",
@@ -4220,7 +5030,9 @@
       "aliases": [],
       "offsetMinutes": [
         540
-      ]
+      ],
+      "latitude": 7.333333333333333,
+      "longitude": 134.48333333333332
     },
     {
       "id": "Pacific/Pitcairn",
@@ -4229,17 +5041,21 @@
       "aliases": [],
       "offsetMinutes": [
         -480
-      ]
+      ],
+      "latitude": -25.066666666666666,
+      "longitude": -130.08333333333334
     },
     {
       "id": "Pacific/Pohnpei",
       "country": "Micronesia",
       "countryCode": "FM",
       "aliases": [],
-      "comment": "Pohnpei/Ponape",
       "offsetMinutes": [
         660
-      ]
+      ],
+      "latitude": 6.966666666666667,
+      "longitude": 158.21666666666667,
+      "comment": "Pohnpei/Ponape"
     },
     {
       "id": "Pacific/Port_Moresby",
@@ -4249,10 +5065,12 @@
         "Pacific/Truk",
         "Pacific/Yap"
       ],
-      "comment": "most of Papua New Guinea",
       "offsetMinutes": [
         600
-      ]
+      ],
+      "comment": "most of Papua New Guinea",
+      "latitude": -9.5,
+      "longitude": 147.16666666666666
     },
     {
       "id": "Pacific/Rarotonga",
@@ -4261,7 +5079,9 @@
       "aliases": [],
       "offsetMinutes": [
         -600
-      ]
+      ],
+      "latitude": -21.233333333333334,
+      "longitude": -159.76666666666668
     },
     {
       "id": "Pacific/Saipan",
@@ -4270,27 +5090,33 @@
       "aliases": [],
       "offsetMinutes": [
         600
-      ]
+      ],
+      "latitude": 15.2,
+      "longitude": 145.75
     },
     {
       "id": "Pacific/Tahiti",
       "country": "French Polynesia",
       "countryCode": "PF",
       "aliases": [],
-      "comment": "Society Islands",
       "offsetMinutes": [
         -600
-      ]
+      ],
+      "comment": "Society Islands",
+      "latitude": -17.533333333333335,
+      "longitude": -149.56666666666666
     },
     {
       "id": "Pacific/Tarawa",
       "country": "Kiribati",
       "countryCode": "KI",
       "aliases": [],
-      "comment": "Gilbert Islands",
       "offsetMinutes": [
         720
-      ]
+      ],
+      "comment": "Gilbert Islands",
+      "latitude": 1.4166666666666667,
+      "longitude": 173
     },
     {
       "id": "Pacific/Tongatapu",
@@ -4299,17 +5125,21 @@
       "aliases": [],
       "offsetMinutes": [
         780
-      ]
+      ],
+      "latitude": -21.133333333333333,
+      "longitude": -175.2
     },
     {
       "id": "Pacific/Wake",
       "country": "U.S. Outlying Islands",
       "countryCode": "UM",
       "aliases": [],
-      "comment": "Wake Island",
       "offsetMinutes": [
         720
-      ]
+      ],
+      "latitude": 19.283333333333335,
+      "longitude": 166.61666666666667,
+      "comment": "Wake Island"
     },
     {
       "id": "Pacific/Wallis",
@@ -4318,7 +5148,9 @@
       "aliases": [],
       "offsetMinutes": [
         720
-      ]
+      ],
+      "latitude": -13.3,
+      "longitude": -176.16666666666666
     }
   ]
 }
