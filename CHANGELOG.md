@@ -1,6 +1,6 @@
 # Changelog
 
-## [Next Version] (Chrome Extension)
+## [1.4] – 2026/12/26 (Chrome Extension)
 
 - Chrome: Added a day/night indicator to analog clocks, with independent options to tint the clock face and show a ☀️/🌙 icon next to the digital clock, based on each time zone's actual sunrise/sunset
 - Chrome: Added time zone search by common abbreviation, for example `PST` and `JST`. Known limitation: for zones outside North America that use daylight saving, only the abbreviation for whichever season was in effect when this version was built tends to work, and it does not change afterward (for example, this version was built in winter, so searching `CEST`, `BST`, `NZST`, or `AEST` may find no results); this is expected to improve in a future update
