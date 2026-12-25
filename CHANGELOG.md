@@ -2,6 +2,7 @@
 
 ## [Next Version] (Chrome Extension)
 
+- Chrome: Added a day/night indicator to analog clocks, with independent options to tint the clock face and show a ☀️/🌙 icon next to the digital clock, based on each time zone's actual sunrise/sunset
 - Chrome: Fixed the Undo toast remaining visible and usable after finishing editing; finishing editing now clears the pending undo
 
 ## [1.3] – 2026/12/05 (Chrome Extension)
