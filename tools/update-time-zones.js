@@ -135,12 +135,51 @@ function offsetMinutes(zoneId) {
   );
 }
 
+function abbreviationFromShortName(zoneId, date) {
+  const part = new Intl.DateTimeFormat('en-US', {
+    timeZone: zoneId,
+    timeZoneName: 'short',
+  })
+    .formatToParts(date)
+    .find((item) => item.type === 'timeZoneName')?.value;
+
+  // Intl falls back to a numeric "GMT+9" style string when it has no letter
+  // abbreviation for the zone; only keep genuine letter abbreviations such
+  // as "PST" or "CET".
+  return part && /^[A-Za-z]+$/.test(part) ? part : null;
+}
+
+function abbreviationFromCurrentOffset(currentOffset) {
+  // TZDB itself defines a letter abbreviation (e.g. "JST", "IST") for some
+  // zones that never observe DST and that Intl/CLDR has no abbreviation
+  // for. NodaTime surfaces it as the parenthesized part of currentOffset,
+  // e.g. "+09 (JST)"; zones without one repeat the numeric offset instead,
+  // e.g. "+04 (+04)".
+  const match = /\(([^)]+)\)/.exec(currentOffset ?? '');
+  const inner = match ? match[1] : null;
+  return inner && /^[A-Za-z]+$/.test(inner) ? inner : null;
+}
+
+function timeZoneAbbreviations(zoneId, currentOffset) {
+  const fromShortNames = OFFSET_REFERENCE_DATES.map((date) =>
+    abbreviationFromShortName(zoneId, date),
+  ).filter(Boolean);
+
+  // Union rather than "prefer short names, else fall back": the Jan 1/Jul 1
+  // reference dates miss a rule change that takes effect between them (for
+  // example a zone switching to permanent DST later in the year), but
+  // currentOffset, read "now", can still catch it.
+  const fromCurrentOffset = abbreviationFromCurrentOffset(currentOffset);
+  return [...new Set([...fromShortNames, ...(fromCurrentOffset ? [fromCurrentOffset] : [])])];
+}
+
 function normalizeZone(zone, locationsByZoneId) {
   if (!zone || typeof zone !== 'object') {
     throw new TypeError('Expected zone to be an object');
   }
 
   const location = zone.location;
+  const abbreviations = timeZoneAbbreviations(zone.id, zone.currentOffset);
   const entry = {
     id: asString(zone.id, 'zone.id'),
     country: asString(location.countryName, `${zone.id}.location.countryName`),
@@ -148,6 +187,10 @@ function normalizeZone(zone, locationsByZoneId) {
     aliases: asStringArray(zone.aliases ?? [], `${zone.id}.aliases`),
     offsetMinutes: offsetMinutes(zone.id),
   };
+
+  if (abbreviations.length > 0) {
+    entry.abbreviations = abbreviations;
+  }
 
   if (typeof location.comment === 'string' && location.comment.length > 0) {
     entry.comment = location.comment;
@@ -162,7 +205,7 @@ function normalizeZone(zone, locationsByZoneId) {
   return entry;
 }
 
-function normalizeAliasZone(alias, aliasLocation) {
+function normalizeAliasZone(alias, aliasLocation, abbreviations) {
   const entry = {
     id: alias,
     country: aliasLocation.country,
@@ -170,6 +213,10 @@ function normalizeAliasZone(alias, aliasLocation) {
     aliases: [],
     offsetMinutes: offsetMinutes(alias),
   };
+
+  if (abbreviations.length > 0) {
+    entry.abbreviations = abbreviations;
+  }
 
   if (aliasLocation.latitude !== undefined) {
     entry.latitude = aliasLocation.latitude;
@@ -194,7 +241,7 @@ function locationBackedAliasZones(zones, locationsByZoneId) {
         continue;
       }
 
-      entriesById.set(alias, normalizeAliasZone(alias, aliasLocation));
+      entriesById.set(alias, normalizeAliasZone(alias, aliasLocation, zone.abbreviations ?? []));
     }
   }
 

@@ -3,6 +3,8 @@
 ## [Next Version] (Chrome Extension)
 
 - Chrome: Added a day/night indicator to analog clocks, with independent options to tint the clock face and show a ☀️/🌙 icon next to the digital clock, based on each time zone's actual sunrise/sunset
+- Chrome: Added time zone search by common abbreviation, for example `PST` and `JST`. Known limitation: for zones outside North America that use daylight saving, only the abbreviation for whichever season was in effect when this version was built tends to work, and it does not change afterward (for example, this version was built in winter, so searching `CEST`, `BST`, `NZST`, or `AEST` may find no results); this is expected to improve in a future update
+- Chrome: Added the UTC offset to each entry in the time zone picker, for example `Asia/Tokyo, UTC+9`
 - Chrome: Fixed the Undo toast remaining visible and usable after finishing editing; finishing editing now clears the pending undo
 
 ## [1.3] – 2026/12/05 (Chrome Extension)

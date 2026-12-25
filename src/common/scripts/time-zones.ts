@@ -6,6 +6,7 @@ export interface TimeZoneEntry {
   countryCode: string;
   comment?: string;
   aliases: string[];
+  abbreviations?: string[];
   offsetMinutes?: number[];
   latitude?: number;
   longitude?: number;
@@ -85,10 +86,31 @@ export function findTimeZoneEntry(zoneId: string): TimeZoneEntry | undefined {
   return timeZones.find((entry) => entry.id === zoneId || entry.aliases.includes(zoneId));
 }
 
+function formatUtcOffset(minutes: number): string {
+  const sign = minutes < 0 ? '-' : '+';
+  const absMinutes = Math.abs(minutes);
+  const hours = Math.floor(absMinutes / 60);
+  const remainingMinutes = absMinutes % 60;
+  return remainingMinutes === 0
+    ? `${sign}${hours}`
+    : `${sign}${hours}:${String(remainingMinutes).padStart(2, '0')}`;
+}
+
+export function timeZoneUtcOffsetLabel(entry: TimeZoneEntry): string | null {
+  if (!entry.offsetMinutes || entry.offsetMinutes.length === 0) {
+    return null;
+  }
+  // Zones with DST carry two distinct offsets (e.g. standard and daylight);
+  // show both since which one is "current" depends on today's date.
+  return `UTC${entry.offsetMinutes.map(formatUtcOffset).join('/')}`;
+}
+
 export function formatTimeZoneLabel(entry: TimeZoneEntry): string {
   const city = timeZoneCityName(entry.id);
   const region = entry.comment ? `${entry.country} - ${entry.comment}` : entry.country;
-  return `${city}, ${region} (${entry.id})`;
+  const offsetLabel = timeZoneUtcOffsetLabel(entry);
+  const zoneDetails = offsetLabel ? `${entry.id}, ${offsetLabel}` : entry.id;
+  return `${city}, ${region} (${zoneDetails})`;
 }
 
 export function timeZoneSearchText(entry: TimeZoneEntry): string {
@@ -100,6 +122,7 @@ export function timeZoneSearchText(entry: TimeZoneEntry): string {
       entry.countryCode,
       entry.comment || '',
       ...entry.aliases,
+      ...(entry.abbreviations || []),
     ].join(' '),
   );
 }
